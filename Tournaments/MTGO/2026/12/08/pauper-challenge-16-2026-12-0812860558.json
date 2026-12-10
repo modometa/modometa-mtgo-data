@@ -3,14 +3,487 @@
     "Date": "2026-12-08",
     "Name": "Pauper Challenge 16",
     "Uri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558",
-    "Formats": "Pauper",
-    "PlayerCount": 34
+    "Formats": "Pauper"
   },
   "Decks": [
     {
       "Date": "2026-12-08T11:00:00+00:00",
-      "Player": "True-Name-Nemesis",
+      "Player": "__Noob__",
       "Result": "1st Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck___Noob__",
+      "Mainboard": [
+        {
+          "Count": 1,
+          "CardName": "Avenging Hunter"
+        },
+        {
+          "Count": 3,
+          "CardName": "Campfire"
+        },
+        {
+          "Count": 4,
+          "CardName": "Cast Down"
+        },
+        {
+          "Count": 3,
+          "CardName": "Crypt Rats"
+        },
+        {
+          "Count": 4,
+          "CardName": "Defile"
+        },
+        {
+          "Count": 3,
+          "CardName": "Desert"
+        },
+        {
+          "Count": 4,
+          "CardName": "Eviscerator's Insight"
+        },
+        {
+          "Count": 4,
+          "CardName": "Fanatical Offering"
+        },
+        {
+          "Count": 3,
+          "CardName": "Ichor Wellspring"
+        },
+        {
+          "Count": 3,
+          "CardName": "Khalni Garden"
+        },
+        {
+          "Count": 3,
+          "CardName": "Lembas"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mycosynth Wellspring"
+        },
+        {
+          "Count": 4,
+          "CardName": "Nihil Spellbomb"
+        },
+        {
+          "Count": 2,
+          "CardName": "Reckoner's Bargain"
+        },
+        {
+          "Count": 1,
+          "CardName": "Snow-Covered Forest"
+        },
+        {
+          "Count": 1,
+          "CardName": "Snuff Out"
+        },
+        {
+          "Count": 11,
+          "CardName": "Swamp"
+        },
+        {
+          "Count": 3,
+          "CardName": "Tithing Blade"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 2,
+          "CardName": "Drown in Sorrow"
+        },
+        {
+          "Count": 2,
+          "CardName": "Duress"
+        },
+        {
+          "Count": 3,
+          "CardName": "Rancid Earth"
+        },
+        {
+          "Count": 2,
+          "CardName": "Relic of Progenitus"
+        },
+        {
+          "Count": 2,
+          "CardName": "Troublemaker Ouphe"
+        },
+        {
+          "Count": 4,
+          "CardName": "Weather the Storm"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-08T11:00:00+00:00",
+      "Player": "TuggaNaxos",
+      "Result": "2nd Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck_TuggaNaxos",
+      "Mainboard": [
+        {
+          "Count": 3,
+          "CardName": "Faithless Looting"
+        },
+        {
+          "Count": 4,
+          "CardName": "Fiery Temper"
+        },
+        {
+          "Count": 3,
+          "CardName": "Fireblast"
+        },
+        {
+          "Count": 4,
+          "CardName": "Grab the Prize"
+        },
+        {
+          "Count": 3,
+          "CardName": "Guttersnipe"
+        },
+        {
+          "Count": 4,
+          "CardName": "Highway Robbery"
+        },
+        {
+          "Count": 4,
+          "CardName": "Kessig Flamebreather"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lava Dart"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lightning Bolt"
+        },
+        {
+          "Count": 19,
+          "CardName": "Mountain"
+        },
+        {
+          "Count": 4,
+          "CardName": "Sneaky Snacker"
+        },
+        {
+          "Count": 4,
+          "CardName": "Voldaren Epicure"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 4,
+          "CardName": "Pyroblast"
+        },
+        {
+          "Count": 2,
+          "CardName": "Red Elemental Blast"
+        },
+        {
+          "Count": 3,
+          "CardName": "Relic of Progenitus"
+        },
+        {
+          "Count": 2,
+          "CardName": "Searing Blaze"
+        },
+        {
+          "Count": 4,
+          "CardName": "Smash to Smithereens"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-08T11:00:00+00:00",
+      "Player": "flower270",
+      "Result": "3rd Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck_flower270",
+      "Mainboard": [
+        {
+          "Count": 1,
+          "CardName": "Arms of Hadar"
+        },
+        {
+          "Count": 3,
+          "CardName": "Augur of Bolas"
+        },
+        {
+          "Count": 4,
+          "CardName": "Baleful Strix"
+        },
+        {
+          "Count": 2,
+          "CardName": "Bojuka Bog"
+        },
+        {
+          "Count": 3,
+          "CardName": "Brainstorm"
+        },
+        {
+          "Count": 1,
+          "CardName": "Campfire"
+        },
+        {
+          "Count": 3,
+          "CardName": "Cast Down"
+        },
+        {
+          "Count": 4,
+          "CardName": "Contaminated Aquifer"
+        },
+        {
+          "Count": 1,
+          "CardName": "Contaminated Landscape"
+        },
+        {
+          "Count": 4,
+          "CardName": "Counterspell"
+        },
+        {
+          "Count": 2,
+          "CardName": "Dispel"
+        },
+        {
+          "Count": 1,
+          "CardName": "Extract a Confession"
+        },
+        {
+          "Count": 3,
+          "CardName": "Faerie Seer"
+        },
+        {
+          "Count": 10,
+          "CardName": "Island"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lórien Revealed"
+        },
+        {
+          "Count": 2,
+          "CardName": "Ninja of the Deep Hours"
+        },
+        {
+          "Count": 2,
+          "CardName": "Plunder the Trollshaws"
+        },
+        {
+          "Count": 4,
+          "CardName": "Snuff Out"
+        },
+        {
+          "Count": 3,
+          "CardName": "Spellstutter Sprite"
+        },
+        {
+          "Count": 1,
+          "CardName": "Swamp"
+        },
+        {
+          "Count": 2,
+          "CardName": "Thorn of the Black Rose"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 4,
+          "CardName": "Annul"
+        },
+        {
+          "Count": 1,
+          "CardName": "Arms of Hadar"
+        },
+        {
+          "Count": 2,
+          "CardName": "Blue Elemental Blast"
+        },
+        {
+          "Count": 1,
+          "CardName": "Campfire"
+        },
+        {
+          "Count": 4,
+          "CardName": "Hydroblast"
+        },
+        {
+          "Count": 1,
+          "CardName": "Okiba-Gang Shinobi"
+        },
+        {
+          "Count": 2,
+          "CardName": "Relic of Progenitus"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-08T11:00:00+00:00",
+      "Player": "Shiib",
+      "Result": "4th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck_Shiib",
+      "Mainboard": [
+        {
+          "Count": 4,
+          "CardName": "Avenging Hunter"
+        },
+        {
+          "Count": 2,
+          "CardName": "Elvish Mystic"
+        },
+        {
+          "Count": 11,
+          "CardName": "Forest"
+        },
+        {
+          "Count": 3,
+          "CardName": "Fyndhorn Elves"
+        },
+        {
+          "Count": 4,
+          "CardName": "Generous Ent"
+        },
+        {
+          "Count": 1,
+          "CardName": "Gingerbread Cabin"
+        },
+        {
+          "Count": 2,
+          "CardName": "Land Grant"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lead the Stampede"
+        },
+        {
+          "Count": 3,
+          "CardName": "Llanowar Elves"
+        },
+        {
+          "Count": 4,
+          "CardName": "Masked Vandal"
+        },
+        {
+          "Count": 4,
+          "CardName": "Nyxborn Hydra"
+        },
+        {
+          "Count": 4,
+          "CardName": "Priest of Titania"
+        },
+        {
+          "Count": 4,
+          "CardName": "Quirion Ranger"
+        },
+        {
+          "Count": 2,
+          "CardName": "Sagu Wildling"
+        },
+        {
+          "Count": 4,
+          "CardName": "Timberwatch Elf"
+        },
+        {
+          "Count": 4,
+          "CardName": "Winding Way"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 4,
+          "CardName": "Faerie Macabre"
+        },
+        {
+          "Count": 4,
+          "CardName": "Monstrous Emergence"
+        },
+        {
+          "Count": 4,
+          "CardName": "Primordial Pachyderm"
+        },
+        {
+          "Count": 3,
+          "CardName": "Vitu-Ghazi Inspector"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-08T11:00:00+00:00",
+      "Player": "hyuma",
+      "Result": "5th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck_hyuma",
+      "Mainboard": [
+        {
+          "Count": 2,
+          "CardName": "Clockwork Percussionist"
+        },
+        {
+          "Count": 3,
+          "CardName": "Faithless Looting"
+        },
+        {
+          "Count": 4,
+          "CardName": "Fiery Temper"
+        },
+        {
+          "Count": 4,
+          "CardName": "Fireblast"
+        },
+        {
+          "Count": 4,
+          "CardName": "Grab the Prize"
+        },
+        {
+          "Count": 4,
+          "CardName": "Guttersnipe"
+        },
+        {
+          "Count": 4,
+          "CardName": "Highway Robbery"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lava Dart"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lightning Bolt"
+        },
+        {
+          "Count": 19,
+          "CardName": "Mountain"
+        },
+        {
+          "Count": 4,
+          "CardName": "Sneaky Snacker"
+        },
+        {
+          "Count": 4,
+          "CardName": "Voldaren Epicure"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 4,
+          "CardName": "Pyroblast"
+        },
+        {
+          "Count": 1,
+          "CardName": "Red Elemental Blast"
+        },
+        {
+          "Count": 3,
+          "CardName": "Relic of Progenitus"
+        },
+        {
+          "Count": 3,
+          "CardName": "Searing Blaze"
+        },
+        {
+          "Count": 4,
+          "CardName": "Smash to Smithereens"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-08T11:00:00+00:00",
+      "Player": "True-Name-Nemesis",
+      "Result": "6th Place",
       "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck_True-Name-Nemesis",
       "Mainboard": [
         {
@@ -151,192 +624,8 @@
     },
     {
       "Date": "2026-12-08T11:00:00+00:00",
-      "Player": "__Noob__",
-      "Result": "2nd Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck___Noob__",
-      "Mainboard": [
-        {
-          "Count": 1,
-          "CardName": "Avenging Hunter"
-        },
-        {
-          "Count": 3,
-          "CardName": "Campfire"
-        },
-        {
-          "Count": 4,
-          "CardName": "Cast Down"
-        },
-        {
-          "Count": 3,
-          "CardName": "Crypt Rats"
-        },
-        {
-          "Count": 4,
-          "CardName": "Defile"
-        },
-        {
-          "Count": 3,
-          "CardName": "Desert"
-        },
-        {
-          "Count": 4,
-          "CardName": "Eviscerator's Insight"
-        },
-        {
-          "Count": 4,
-          "CardName": "Fanatical Offering"
-        },
-        {
-          "Count": 3,
-          "CardName": "Ichor Wellspring"
-        },
-        {
-          "Count": 3,
-          "CardName": "Khalni Garden"
-        },
-        {
-          "Count": 3,
-          "CardName": "Lembas"
-        },
-        {
-          "Count": 4,
-          "CardName": "Mycosynth Wellspring"
-        },
-        {
-          "Count": 4,
-          "CardName": "Nihil Spellbomb"
-        },
-        {
-          "Count": 2,
-          "CardName": "Reckoner's Bargain"
-        },
-        {
-          "Count": 1,
-          "CardName": "Snow-Covered Forest"
-        },
-        {
-          "Count": 1,
-          "CardName": "Snuff Out"
-        },
-        {
-          "Count": 11,
-          "CardName": "Swamp"
-        },
-        {
-          "Count": 3,
-          "CardName": "Tithing Blade"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 2,
-          "CardName": "Drown in Sorrow"
-        },
-        {
-          "Count": 2,
-          "CardName": "Duress"
-        },
-        {
-          "Count": 3,
-          "CardName": "Rancid Earth"
-        },
-        {
-          "Count": 2,
-          "CardName": "Relic of Progenitus"
-        },
-        {
-          "Count": 2,
-          "CardName": "Troublemaker Ouphe"
-        },
-        {
-          "Count": 4,
-          "CardName": "Weather the Storm"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-08T11:00:00+00:00",
-      "Player": "hyuma",
-      "Result": "3rd Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck_hyuma",
-      "Mainboard": [
-        {
-          "Count": 2,
-          "CardName": "Clockwork Percussionist"
-        },
-        {
-          "Count": 3,
-          "CardName": "Faithless Looting"
-        },
-        {
-          "Count": 4,
-          "CardName": "Fiery Temper"
-        },
-        {
-          "Count": 4,
-          "CardName": "Fireblast"
-        },
-        {
-          "Count": 4,
-          "CardName": "Grab the Prize"
-        },
-        {
-          "Count": 4,
-          "CardName": "Guttersnipe"
-        },
-        {
-          "Count": 4,
-          "CardName": "Highway Robbery"
-        },
-        {
-          "Count": 4,
-          "CardName": "Lava Dart"
-        },
-        {
-          "Count": 4,
-          "CardName": "Lightning Bolt"
-        },
-        {
-          "Count": 19,
-          "CardName": "Mountain"
-        },
-        {
-          "Count": 4,
-          "CardName": "Sneaky Snacker"
-        },
-        {
-          "Count": 4,
-          "CardName": "Voldaren Epicure"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 4,
-          "CardName": "Pyroblast"
-        },
-        {
-          "Count": 1,
-          "CardName": "Red Elemental Blast"
-        },
-        {
-          "Count": 3,
-          "CardName": "Relic of Progenitus"
-        },
-        {
-          "Count": 3,
-          "CardName": "Searing Blaze"
-        },
-        {
-          "Count": 4,
-          "CardName": "Smash to Smithereens"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-08T11:00:00+00:00",
       "Player": "prae312",
-      "Result": "4th Place",
+      "Result": "7th Place",
       "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck_prae312",
       "Mainboard": [
         {
@@ -452,296 +741,6 @@
         {
           "Count": 2,
           "CardName": "Smash to Dust"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-08T11:00:00+00:00",
-      "Player": "TuggaNaxos",
-      "Result": "5th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck_TuggaNaxos",
-      "Mainboard": [
-        {
-          "Count": 3,
-          "CardName": "Faithless Looting"
-        },
-        {
-          "Count": 4,
-          "CardName": "Fiery Temper"
-        },
-        {
-          "Count": 3,
-          "CardName": "Fireblast"
-        },
-        {
-          "Count": 4,
-          "CardName": "Grab the Prize"
-        },
-        {
-          "Count": 3,
-          "CardName": "Guttersnipe"
-        },
-        {
-          "Count": 4,
-          "CardName": "Highway Robbery"
-        },
-        {
-          "Count": 4,
-          "CardName": "Kessig Flamebreather"
-        },
-        {
-          "Count": 4,
-          "CardName": "Lava Dart"
-        },
-        {
-          "Count": 4,
-          "CardName": "Lightning Bolt"
-        },
-        {
-          "Count": 19,
-          "CardName": "Mountain"
-        },
-        {
-          "Count": 4,
-          "CardName": "Sneaky Snacker"
-        },
-        {
-          "Count": 4,
-          "CardName": "Voldaren Epicure"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 4,
-          "CardName": "Pyroblast"
-        },
-        {
-          "Count": 2,
-          "CardName": "Red Elemental Blast"
-        },
-        {
-          "Count": 3,
-          "CardName": "Relic of Progenitus"
-        },
-        {
-          "Count": 2,
-          "CardName": "Searing Blaze"
-        },
-        {
-          "Count": 4,
-          "CardName": "Smash to Smithereens"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-08T11:00:00+00:00",
-      "Player": "flower270",
-      "Result": "6th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck_flower270",
-      "Mainboard": [
-        {
-          "Count": 1,
-          "CardName": "Arms of Hadar"
-        },
-        {
-          "Count": 3,
-          "CardName": "Augur of Bolas"
-        },
-        {
-          "Count": 4,
-          "CardName": "Baleful Strix"
-        },
-        {
-          "Count": 2,
-          "CardName": "Bojuka Bog"
-        },
-        {
-          "Count": 3,
-          "CardName": "Brainstorm"
-        },
-        {
-          "Count": 1,
-          "CardName": "Campfire"
-        },
-        {
-          "Count": 3,
-          "CardName": "Cast Down"
-        },
-        {
-          "Count": 4,
-          "CardName": "Contaminated Aquifer"
-        },
-        {
-          "Count": 1,
-          "CardName": "Contaminated Landscape"
-        },
-        {
-          "Count": 4,
-          "CardName": "Counterspell"
-        },
-        {
-          "Count": 2,
-          "CardName": "Dispel"
-        },
-        {
-          "Count": 1,
-          "CardName": "Extract a Confession"
-        },
-        {
-          "Count": 3,
-          "CardName": "Faerie Seer"
-        },
-        {
-          "Count": 10,
-          "CardName": "Island"
-        },
-        {
-          "Count": 4,
-          "CardName": "Lórien Revealed"
-        },
-        {
-          "Count": 2,
-          "CardName": "Ninja of the Deep Hours"
-        },
-        {
-          "Count": 2,
-          "CardName": "Plunder the Trollshaws"
-        },
-        {
-          "Count": 4,
-          "CardName": "Snuff Out"
-        },
-        {
-          "Count": 3,
-          "CardName": "Spellstutter Sprite"
-        },
-        {
-          "Count": 1,
-          "CardName": "Swamp"
-        },
-        {
-          "Count": 2,
-          "CardName": "Thorn of the Black Rose"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 4,
-          "CardName": "Annul"
-        },
-        {
-          "Count": 1,
-          "CardName": "Arms of Hadar"
-        },
-        {
-          "Count": 2,
-          "CardName": "Blue Elemental Blast"
-        },
-        {
-          "Count": 1,
-          "CardName": "Campfire"
-        },
-        {
-          "Count": 4,
-          "CardName": "Hydroblast"
-        },
-        {
-          "Count": 1,
-          "CardName": "Okiba-Gang Shinobi"
-        },
-        {
-          "Count": 2,
-          "CardName": "Relic of Progenitus"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-08T11:00:00+00:00",
-      "Player": "Shiib",
-      "Result": "7th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-0812860558#deck_Shiib",
-      "Mainboard": [
-        {
-          "Count": 4,
-          "CardName": "Avenging Hunter"
-        },
-        {
-          "Count": 2,
-          "CardName": "Elvish Mystic"
-        },
-        {
-          "Count": 11,
-          "CardName": "Forest"
-        },
-        {
-          "Count": 3,
-          "CardName": "Fyndhorn Elves"
-        },
-        {
-          "Count": 4,
-          "CardName": "Generous Ent"
-        },
-        {
-          "Count": 1,
-          "CardName": "Gingerbread Cabin"
-        },
-        {
-          "Count": 2,
-          "CardName": "Land Grant"
-        },
-        {
-          "Count": 4,
-          "CardName": "Lead the Stampede"
-        },
-        {
-          "Count": 3,
-          "CardName": "Llanowar Elves"
-        },
-        {
-          "Count": 4,
-          "CardName": "Masked Vandal"
-        },
-        {
-          "Count": 4,
-          "CardName": "Nyxborn Hydra"
-        },
-        {
-          "Count": 4,
-          "CardName": "Priest of Titania"
-        },
-        {
-          "Count": 4,
-          "CardName": "Quirion Ranger"
-        },
-        {
-          "Count": 2,
-          "CardName": "Sagu Wildling"
-        },
-        {
-          "Count": 4,
-          "CardName": "Timberwatch Elf"
-        },
-        {
-          "Count": 4,
-          "CardName": "Winding Way"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 4,
-          "CardName": "Faerie Macabre"
-        },
-        {
-          "Count": 4,
-          "CardName": "Monstrous Emergence"
-        },
-        {
-          "Count": 4,
-          "CardName": "Primordial Pachyderm"
-        },
-        {
-          "Count": 3,
-          "CardName": "Vitu-Ghazi Inspector"
         }
       ]
     },
@@ -3592,58 +3591,7 @@
       ]
     }
   ],
-  "Rounds": [
-    {
-      "RoundName": "Quarterfinals",
-      "Matches": [
-        {
-          "Player1": "__Noob__",
-          "Player2": "barff",
-          "Result": "2-0-0"
-        },
-        {
-          "Player1": "True-Name-Nemesis",
-          "Player2": "flower270",
-          "Result": "2-1-0"
-        },
-        {
-          "Player1": "prae312",
-          "Player2": "TuggaNaxos",
-          "Result": "2-0-0"
-        },
-        {
-          "Player1": "hyuma",
-          "Player2": "Shiib",
-          "Result": "2-0-0"
-        }
-      ]
-    },
-    {
-      "RoundName": "Semifinals",
-      "Matches": [
-        {
-          "Player1": "__Noob__",
-          "Player2": "hyuma",
-          "Result": "2-1-0"
-        },
-        {
-          "Player1": "True-Name-Nemesis",
-          "Player2": "prae312",
-          "Result": "2-0-0"
-        }
-      ]
-    },
-    {
-      "RoundName": "Finals",
-      "Matches": [
-        {
-          "Player1": "True-Name-Nemesis",
-          "Player2": "__Noob__",
-          "Result": "2-0-0"
-        }
-      ]
-    }
-  ],
+  "Rounds": [],
   "Standings": [
     {
       "Rank": 1,
