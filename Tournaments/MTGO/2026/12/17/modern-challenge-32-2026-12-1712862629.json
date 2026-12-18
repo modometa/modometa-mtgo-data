@@ -3,13 +3,294 @@
     "Date": "2026-12-17",
     "Name": "Modern Challenge 32",
     "Uri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629",
-    "Formats": "Modern"
+    "Formats": "Modern",
+    "PlayerCount": 48
   },
   "Decks": [
     {
       "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "rastaf",
+      "Player": "jtl005",
       "Result": "1st Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_jtl005",
+      "Mainboard": [
+        {
+          "Count": 2,
+          "CardName": "Bloodstained Mire"
+        },
+        {
+          "Count": 4,
+          "CardName": "Counterspell"
+        },
+        {
+          "Count": 4,
+          "CardName": "Fatal Push"
+        },
+        {
+          "Count": 1,
+          "CardName": "Flooded Strand"
+        },
+        {
+          "Count": 4,
+          "CardName": "Force of Negation"
+        },
+        {
+          "Count": 1,
+          "CardName": "Harbinger of the Seas"
+        },
+        {
+          "Count": 2,
+          "CardName": "Island"
+        },
+        {
+          "Count": 2,
+          "CardName": "Marsh Flats"
+        },
+        {
+          "Count": 2,
+          "CardName": "Orcish Bowmasters"
+        },
+        {
+          "Count": 1,
+          "CardName": "Otawara, Soaring City"
+        },
+        {
+          "Count": 4,
+          "CardName": "Polluted Delta"
+        },
+        {
+          "Count": 4,
+          "CardName": "Psychic Frog"
+        },
+        {
+          "Count": 4,
+          "CardName": "Quantum Riddler"
+        },
+        {
+          "Count": 1,
+          "CardName": "Scalding Tarn"
+        },
+        {
+          "Count": 2,
+          "CardName": "Sheoldred's Edict"
+        },
+        {
+          "Count": 2,
+          "CardName": "Sink into Stupor"
+        },
+        {
+          "Count": 2,
+          "CardName": "Spell Snare"
+        },
+        {
+          "Count": 4,
+          "CardName": "Subtlety"
+        },
+        {
+          "Count": 1,
+          "CardName": "Swamp"
+        },
+        {
+          "Count": 3,
+          "CardName": "Tamiyo, Inquisitive Student"
+        },
+        {
+          "Count": 4,
+          "CardName": "Thoughtseize"
+        },
+        {
+          "Count": 2,
+          "CardName": "Undercity Sewers"
+        },
+        {
+          "Count": 4,
+          "CardName": "Watery Grave"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 1,
+          "CardName": "Bloodchief's Thirst"
+        },
+        {
+          "Count": 4,
+          "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 2,
+          "CardName": "Engineered Explosives"
+        },
+        {
+          "Count": 1,
+          "CardName": "Harbinger of the Seas"
+        },
+        {
+          "Count": 3,
+          "CardName": "Leyline of the Void"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mystical Dispute"
+        },
+        {
+          "Count": 2,
+          "CardName": "Orcish Bowmasters"
+        },
+        {
+          "Count": 1,
+          "CardName": "Spell Pierce"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "yPrincipe",
+      "Result": "2nd Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_yPrincipe",
+      "Mainboard": [
+        {
+          "Count": 1,
+          "CardName": "Aftermath Analyst"
+        },
+        {
+          "Count": 4,
+          "CardName": "Amulet of Vigor"
+        },
+        {
+          "Count": 4,
+          "CardName": "Arboreal Grazer"
+        },
+        {
+          "Count": 3,
+          "CardName": "Boseiju, Who Endures"
+        },
+        {
+          "Count": 4,
+          "CardName": "Crumbling Vestige"
+        },
+        {
+          "Count": 1,
+          "CardName": "Cultivator Colossus"
+        },
+        {
+          "Count": 1,
+          "CardName": "Echoing Deeps"
+        },
+        {
+          "Count": 4,
+          "CardName": "Explore"
+        },
+        {
+          "Count": 3,
+          "CardName": "Forest"
+        },
+        {
+          "Count": 2,
+          "CardName": "Genesis Device"
+        },
+        {
+          "Count": 2,
+          "CardName": "Green Sun's Zenith"
+        },
+        {
+          "Count": 3,
+          "CardName": "Gruul Turf"
+        },
+        {
+          "Count": 1,
+          "CardName": "Hanweir Battlements"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mirrorpool"
+        },
+        {
+          "Count": 3,
+          "CardName": "Primeval Titan"
+        },
+        {
+          "Count": 1,
+          "CardName": "Roiling Canopy"
+        },
+        {
+          "Count": 3,
+          "CardName": "Scapeshift"
+        },
+        {
+          "Count": 1,
+          "CardName": "Shifting Woodland"
+        },
+        {
+          "Count": 4,
+          "CardName": "Simic Growth Chamber"
+        },
+        {
+          "Count": 4,
+          "CardName": "Spelunking"
+        },
+        {
+          "Count": 2,
+          "CardName": "Summoner's Pact"
+        },
+        {
+          "Count": 1,
+          "CardName": "The Mycosynth Gardens"
+        },
+        {
+          "Count": 1,
+          "CardName": "Tolaria West"
+        },
+        {
+          "Count": 4,
+          "CardName": "Urza's Saga"
+        },
+        {
+          "Count": 1,
+          "CardName": "Vesuva"
+        },
+        {
+          "Count": 1,
+          "CardName": "Yavimaya, Cradle of Growth"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 1,
+          "CardName": "Bojuka Bog"
+        },
+        {
+          "Count": 1,
+          "CardName": "Boseiju, Who Endures"
+        },
+        {
+          "Count": 3,
+          "CardName": "Dismember"
+        },
+        {
+          "Count": 1,
+          "CardName": "Engineered Explosives"
+        },
+        {
+          "Count": 2,
+          "CardName": "Force of Vigor"
+        },
+        {
+          "Count": 1,
+          "CardName": "Otawara, Soaring City"
+        },
+        {
+          "Count": 3,
+          "CardName": "Surgical Extraction"
+        },
+        {
+          "Count": 3,
+          "CardName": "Trinisphere"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "rastaf",
+      "Result": "3rd Place",
       "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_rastaf",
       "Mainboard": [
         {
@@ -146,146 +427,682 @@
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "Capitano_CL",
-      "Result": "2nd Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Capitano_CL",
+      "Player": "novaschin22",
+      "Result": "4th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_novaschin22",
       "Mainboard": [
         {
-          "Count": 2,
+          "Count": 4,
+          "CardName": "Ajani, Nacatl Pariah"
+        },
+        {
+          "Count": 3,
+          "CardName": "Arena of Glory"
+        },
+        {
+          "Count": 4,
           "CardName": "Arid Mesa"
         },
         {
-          "Count": 2,
-          "CardName": "Artist's Talent"
+          "Count": 1,
+          "CardName": "Blood Moon"
         },
         {
           "Count": 3,
-          "CardName": "Bloodstained Mire"
+          "CardName": "Captain James T. Kirk"
         },
         {
-          "Count": 4,
-          "CardName": "Desperate Ritual"
-        },
-        {
-          "Count": 1,
+          "Count": 2,
           "CardName": "Elegant Parlor"
         },
         {
-          "Count": 1,
-          "CardName": "Gemstone Caverns"
-        },
-        {
-          "Count": 1,
-          "CardName": "Grapeshot"
+          "Count": 3,
+          "CardName": "Flooded Strand"
         },
         {
           "Count": 4,
-          "CardName": "Hex Magic"
-        },
-        {
-          "Count": 4,
-          "CardName": "Manamorphose"
-        },
-        {
-          "Count": 4,
-          "CardName": "Mountain"
+          "CardName": "Galvanic Discharge"
         },
         {
           "Count": 3,
-          "CardName": "Past in Flames"
+          "CardName": "Goblin Bombardment"
         },
         {
           "Count": 4,
-          "CardName": "Pyretic Ritual"
+          "CardName": "Guide of Souls"
+        },
+        {
+          "Count": 2,
+          "CardName": "Lightning Bolt"
         },
         {
           "Count": 4,
-          "CardName": "Ral, Monsoon Mage"
+          "CardName": "Marsh Flats"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mountain"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ocelot Pride"
+        },
+        {
+          "Count": 3,
+          "CardName": "Plains"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ragavan, Nimble Pilferer"
+        },
+        {
+          "Count": 3,
+          "CardName": "Sacred Foundry"
+        },
+        {
+          "Count": 3,
+          "CardName": "Seasoned Pyromancer"
+        },
+        {
+          "Count": 1,
+          "CardName": "Thraben Charm"
+        },
+        {
+          "Count": 4,
+          "CardName": "Voice of Victory"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 2,
+          "CardName": "Blood Moon"
+        },
+        {
+          "Count": 1,
+          "CardName": "Celestial Purge"
+        },
+        {
+          "Count": 2,
+          "CardName": "High Noon"
+        },
+        {
+          "Count": 2,
+          "CardName": "Obsidian Charmaw"
+        },
+        {
+          "Count": 1,
+          "CardName": "Prismatic Ending"
+        },
+        {
+          "Count": 1,
+          "CardName": "Rest in Peace"
+        },
+        {
+          "Count": 2,
+          "CardName": "Sanctifier en-Vec"
+        },
+        {
+          "Count": 1,
+          "CardName": "Wear // Tear"
+        },
+        {
+          "Count": 2,
+          "CardName": "Wrath of the Skies"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "Odin2015",
+      "Result": "5th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Odin2015",
+      "Mainboard": [
+        {
+          "Count": 1,
+          "CardName": "Abstergo Entertainment"
+        },
+        {
+          "Count": 1,
+          "CardName": "Breaker of Creation"
+        },
+        {
+          "Count": 3,
+          "CardName": "Chalice of the Void"
+        },
+        {
+          "Count": 3,
+          "CardName": "Devourer of Destiny"
+        },
+        {
+          "Count": 2,
+          "CardName": "Dismember"
+        },
+        {
+          "Count": 4,
+          "CardName": "Eldrazi Temple"
+        },
+        {
+          "Count": 1,
+          "CardName": "Emrakul, the Promised End"
+        },
+        {
+          "Count": 4,
+          "CardName": "Expedition Map"
+        },
+        {
+          "Count": 3,
+          "CardName": "Glaring Fleshraker"
+        },
+        {
+          "Count": 4,
+          "CardName": "Karn, the Great Creator"
+        },
+        {
+          "Count": 4,
+          "CardName": "Kozilek's Command"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mind Stone"
+        },
+        {
+          "Count": 1,
+          "CardName": "Swamp"
+        },
+        {
+          "Count": 2,
+          "CardName": "Thought-Knot Seer"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ugin's Labyrinth"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ugin, Eye of the Storms"
+        },
+        {
+          "Count": 1,
+          "CardName": "Ulamog, the Ceaseless Hunger"
+        },
+        {
+          "Count": 4,
+          "CardName": "Urza's Mine"
+        },
+        {
+          "Count": 4,
+          "CardName": "Urza's Power Plant"
+        },
+        {
+          "Count": 4,
+          "CardName": "Urza's Tower"
+        },
+        {
+          "Count": 2,
+          "CardName": "Warping Wail"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 1,
+          "CardName": "Cityscape Leveler"
+        },
+        {
+          "Count": 1,
+          "CardName": "Disruptor Flute"
+        },
+        {
+          "Count": 1,
+          "CardName": "Ensnaring Bridge"
+        },
+        {
+          "Count": 1,
+          "CardName": "Extinguisher Battleship"
+        },
+        {
+          "Count": 1,
+          "CardName": "Grafdigger's Cage"
+        },
+        {
+          "Count": 2,
+          "CardName": "Karn, Argent Defender"
+        },
+        {
+          "Count": 1,
+          "CardName": "Liquimetal Coating"
+        },
+        {
+          "Count": 1,
+          "CardName": "The Filigree Sylex"
+        },
+        {
+          "Count": 1,
+          "CardName": "The Stone Brain"
+        },
+        {
+          "Count": 1,
+          "CardName": "Tormod's Crypt"
+        },
+        {
+          "Count": 2,
+          "CardName": "Torpor Orb"
+        },
+        {
+          "Count": 1,
+          "CardName": "Trinisphere"
+        },
+        {
+          "Count": 1,
+          "CardName": "Walking Ballista"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "JPA93",
+      "Result": "6th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_JPA93",
+      "Mainboard": [
+        {
+          "Count": 4,
+          "CardName": "Abhorrent Oculus"
+        },
+        {
+          "Count": 4,
+          "CardName": "Archon of Cruelty"
+        },
+        {
+          "Count": 1,
+          "CardName": "Blood Crypt"
+        },
+        {
+          "Count": 4,
+          "CardName": "Bloodstained Mire"
+        },
+        {
+          "Count": 3,
+          "CardName": "Emperor of Bones"
+        },
+        {
+          "Count": 4,
+          "CardName": "Faithless Looting"
+        },
+        {
+          "Count": 4,
+          "CardName": "Fatal Push"
+        },
+        {
+          "Count": 4,
+          "CardName": "Persist"
+        },
+        {
+          "Count": 4,
+          "CardName": "Polluted Delta"
+        },
+        {
+          "Count": 4,
+          "CardName": "Psychic Frog"
         },
         {
           "Count": 1,
           "CardName": "Raucous Theater"
         },
         {
-          "Count": 3,
-          "CardName": "Reckless Impulse"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ruby Medallion"
+          "Count": 1,
+          "CardName": "Scalding Tarn"
         },
         {
           "Count": 1,
-          "CardName": "Sacred Foundry"
+          "CardName": "Snow-Covered Island"
         },
         {
-          "Count": 3,
-          "CardName": "Scalding Tarn"
+          "Count": 2,
+          "CardName": "Snow-Covered Swamp"
+        },
+        {
+          "Count": 2,
+          "CardName": "Spell Pierce"
         },
         {
           "Count": 1,
           "CardName": "Steam Vents"
         },
         {
+          "Count": 4,
+          "CardName": "Thought Scour"
+        },
+        {
+          "Count": 4,
+          "CardName": "Thoughtseize"
+        },
+        {
           "Count": 1,
-          "CardName": "Sunbaked Canyon"
+          "CardName": "Thundering Falls"
+        },
+        {
+          "Count": 1,
+          "CardName": "Undercity Sewers"
+        },
+        {
+          "Count": 4,
+          "CardName": "Unearth"
         },
         {
           "Count": 2,
-          "CardName": "Twinned Vision"
+          "CardName": "Watery Grave"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 4,
+          "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 1,
+          "CardName": "Damping Sphere"
+        },
+        {
+          "Count": 1,
+          "CardName": "Engineered Explosives"
         },
         {
           "Count": 2,
-          "CardName": "Valakut Awakening"
+          "CardName": "Force of Negation"
+        },
+        {
+          "Count": 1,
+          "CardName": "Meltdown"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mystical Dispute"
+        },
+        {
+          "Count": 1,
+          "CardName": "Nihil Spellbomb"
+        },
+        {
+          "Count": 1,
+          "CardName": "Pyroclasm"
         },
         {
           "Count": 2,
-          "CardName": "Wish"
+          "CardName": "Spell Snare"
+        },
+        {
+          "Count": 1,
+          "CardName": "Vexing Bauble"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "_Falcon_",
+      "Result": "7th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck__Falcon_",
+      "Mainboard": [
+        {
+          "Count": 2,
+          "CardName": "Bloodstained Mire"
+        },
+        {
+          "Count": 4,
+          "CardName": "Counterspell"
+        },
+        {
+          "Count": 4,
+          "CardName": "Fatal Push"
         },
         {
           "Count": 3,
-          "CardName": "Wrenn's Resolve"
+          "CardName": "Force of Negation"
+        },
+        {
+          "Count": 2,
+          "CardName": "Harbinger of the Seas"
+        },
+        {
+          "Count": 2,
+          "CardName": "Island"
+        },
+        {
+          "Count": 1,
+          "CardName": "Kaito, Bane of Nightmares"
+        },
+        {
+          "Count": 2,
+          "CardName": "Marsh Flats"
+        },
+        {
+          "Count": 2,
+          "CardName": "Misty Rainforest"
+        },
+        {
+          "Count": 4,
+          "CardName": "Orcish Bowmasters"
+        },
+        {
+          "Count": 1,
+          "CardName": "Otawara, Soaring City"
+        },
+        {
+          "Count": 4,
+          "CardName": "Polluted Delta"
+        },
+        {
+          "Count": 4,
+          "CardName": "Psychic Frog"
+        },
+        {
+          "Count": 4,
+          "CardName": "Quantum Riddler"
+        },
+        {
+          "Count": 3,
+          "CardName": "Sheoldred's Edict"
+        },
+        {
+          "Count": 2,
+          "CardName": "Sink into Stupor"
+        },
+        {
+          "Count": 2,
+          "CardName": "Spell Snare"
+        },
+        {
+          "Count": 3,
+          "CardName": "Subtlety"
+        },
+        {
+          "Count": 1,
+          "CardName": "Swamp"
+        },
+        {
+          "Count": 1,
+          "CardName": "Theorist's Sanctum"
+        },
+        {
+          "Count": 4,
+          "CardName": "Thoughtseize"
+        },
+        {
+          "Count": 2,
+          "CardName": "Undercity Sewers"
+        },
+        {
+          "Count": 3,
+          "CardName": "Watery Grave"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 4,
+          "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 3,
+          "CardName": "Engineered Explosives"
+        },
+        {
+          "Count": 4,
+          "CardName": "Leyline of the Void"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mystical Dispute"
+        },
+        {
+          "Count": 1,
+          "CardName": "Requiting Hex"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "Sorathrix",
+      "Result": "8th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Sorathrix",
+      "Mainboard": [
+        {
+          "Count": 4,
+          "CardName": "Ajani, Nacatl Pariah"
+        },
+        {
+          "Count": 3,
+          "CardName": "Arena of Glory"
+        },
+        {
+          "Count": 4,
+          "CardName": "Arid Mesa"
+        },
+        {
+          "Count": 1,
+          "CardName": "Blood Moon"
+        },
+        {
+          "Count": 3,
+          "CardName": "Captain James T. Kirk"
+        },
+        {
+          "Count": 1,
+          "CardName": "Dalkovan Encampment"
+        },
+        {
+          "Count": 2,
+          "CardName": "Elegant Parlor"
+        },
+        {
+          "Count": 1,
+          "CardName": "Flooded Strand"
+        },
+        {
+          "Count": 4,
+          "CardName": "Galvanic Discharge"
+        },
+        {
+          "Count": 3,
+          "CardName": "Goblin Bombardment"
+        },
+        {
+          "Count": 4,
+          "CardName": "Guide of Souls"
+        },
+        {
+          "Count": 2,
+          "CardName": "Lightning Bolt"
+        },
+        {
+          "Count": 3,
+          "CardName": "Marsh Flats"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mountain"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ocelot Pride"
+        },
+        {
+          "Count": 2,
+          "CardName": "Plains"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ragavan, Nimble Pilferer"
+        },
+        {
+          "Count": 1,
+          "CardName": "Ranger-Captain of Eos"
+        },
+        {
+          "Count": 3,
+          "CardName": "Sacred Foundry"
+        },
+        {
+          "Count": 2,
+          "CardName": "Seasoned Pyromancer"
+        },
+        {
+          "Count": 1,
+          "CardName": "Thraben Charm"
+        },
+        {
+          "Count": 4,
+          "CardName": "Voice of Victory"
+        },
+        {
+          "Count": 3,
+          "CardName": "Windswept Heath"
         }
       ],
       "Sideboard": [
         {
           "Count": 1,
-          "CardName": "Empty the Warrens"
+          "CardName": "Blood Moon"
         },
         {
           "Count": 1,
-          "CardName": "Grapeshot"
+          "CardName": "Celestial Purge"
         },
         {
-          "Count": 4,
+          "Count": 2,
+          "CardName": "Deafening Silence"
+        },
+        {
+          "Count": 1,
+          "CardName": "Meltdown"
+        },
+        {
+          "Count": 1,
+          "CardName": "Obsidian Charmaw"
+        },
+        {
+          "Count": 2,
           "CardName": "Orim's Chant"
         },
         {
-          "Count": 1,
-          "CardName": "Past in Flames"
-        },
-        {
-          "Count": 4,
-          "CardName": "Prismatic Ending"
+          "Count": 2,
+          "CardName": "Rest in Peace"
         },
         {
           "Count": 1,
           "CardName": "Surgical Extraction"
         },
         {
-          "Count": 1,
-          "CardName": "Untimely Malfunction"
+          "Count": 2,
+          "CardName": "Wear // Tear"
         },
         {
           "Count": 2,
-          "CardName": "Wear // Tear"
+          "CardName": "Wrath of the Skies"
         }
       ]
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
       "Player": "1OR513N86",
-      "Result": "3rd Place",
+      "Result": "9th Place",
       "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_1OR513N86",
       "Mainboard": [
         {
@@ -446,568 +1263,138 @@
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "JPA93",
-      "Result": "4th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_JPA93",
+      "Player": "Nuserdog",
+      "Result": "10th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Nuserdog",
       "Mainboard": [
         {
-          "Count": 4,
-          "CardName": "Abhorrent Oculus"
+          "Count": 2,
+          "CardName": "Arena of Glory"
         },
         {
           "Count": 4,
-          "CardName": "Archon of Cruelty"
+          "CardName": "Arid Mesa"
         },
         {
           "Count": 1,
           "CardName": "Blood Crypt"
         },
         {
-          "Count": 4,
-          "CardName": "Bloodstained Mire"
-        },
-        {
-          "Count": 3,
-          "CardName": "Emperor of Bones"
-        },
-        {
-          "Count": 4,
-          "CardName": "Faithless Looting"
-        },
-        {
-          "Count": 4,
-          "CardName": "Fatal Push"
-        },
-        {
-          "Count": 4,
-          "CardName": "Persist"
-        },
-        {
-          "Count": 4,
-          "CardName": "Polluted Delta"
-        },
-        {
-          "Count": 4,
-          "CardName": "Psychic Frog"
-        },
-        {
           "Count": 1,
-          "CardName": "Raucous Theater"
-        },
-        {
-          "Count": 1,
-          "CardName": "Scalding Tarn"
-        },
-        {
-          "Count": 1,
-          "CardName": "Snow-Covered Island"
-        },
-        {
-          "Count": 2,
-          "CardName": "Snow-Covered Swamp"
-        },
-        {
-          "Count": 2,
-          "CardName": "Spell Pierce"
-        },
-        {
-          "Count": 1,
-          "CardName": "Steam Vents"
-        },
-        {
-          "Count": 4,
-          "CardName": "Thought Scour"
-        },
-        {
-          "Count": 4,
-          "CardName": "Thoughtseize"
-        },
-        {
-          "Count": 1,
-          "CardName": "Thundering Falls"
-        },
-        {
-          "Count": 1,
-          "CardName": "Undercity Sewers"
-        },
-        {
-          "Count": 4,
-          "CardName": "Unearth"
-        },
-        {
-          "Count": 2,
-          "CardName": "Watery Grave"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 4,
           "CardName": "Consign to Memory"
-        },
-        {
-          "Count": 1,
-          "CardName": "Damping Sphere"
-        },
-        {
-          "Count": 1,
-          "CardName": "Engineered Explosives"
-        },
-        {
-          "Count": 2,
-          "CardName": "Force of Negation"
-        },
-        {
-          "Count": 1,
-          "CardName": "Meltdown"
-        },
-        {
-          "Count": 1,
-          "CardName": "Mystical Dispute"
-        },
-        {
-          "Count": 1,
-          "CardName": "Nihil Spellbomb"
-        },
-        {
-          "Count": 1,
-          "CardName": "Pyroclasm"
-        },
-        {
-          "Count": 2,
-          "CardName": "Spell Snare"
-        },
-        {
-          "Count": 1,
-          "CardName": "Vexing Bauble"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "musasabi",
-      "Result": "5th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_musasabi",
-      "Mainboard": [
-        {
-          "Count": 1,
-          "CardName": "Arboreal Grazer"
-        },
-        {
-          "Count": 1,
-          "CardName": "Arid Mesa"
-        },
-        {
-          "Count": 2,
-          "CardName": "Boseiju, Who Endures"
-        },
-        {
-          "Count": 4,
-          "CardName": "Commercial District"
-        },
-        {
-          "Count": 1,
-          "CardName": "Dryad Arbor"
-        },
-        {
-          "Count": 1,
-          "CardName": "Dryad of the Ilysian Grove"
-        },
-        {
-          "Count": 4,
-          "CardName": "Farseek"
-        },
-        {
-          "Count": 2,
-          "CardName": "Forest"
-        },
-        {
-          "Count": 3,
-          "CardName": "Genesis Device"
-        },
-        {
-          "Count": 4,
-          "CardName": "Green Sun's Zenith"
-        },
-        {
-          "Count": 4,
-          "CardName": "Hexhaven Invigorator"
-        },
-        {
-          "Count": 1,
-          "CardName": "Icetill Explorer"
-        },
-        {
-          "Count": 4,
-          "CardName": "Lightning Bolt"
-        },
-        {
-          "Count": 3,
-          "CardName": "Mine Collapse"
-        },
-        {
-          "Count": 2,
-          "CardName": "Mountain"
-        },
-        {
-          "Count": 1,
-          "CardName": "Roiling Canopy"
-        },
-        {
-          "Count": 1,
-          "CardName": "Sakura-Tribe Elder"
-        },
-        {
-          "Count": 2,
-          "CardName": "Sheltered Thicket"
-        },
-        {
-          "Count": 4,
-          "CardName": "Stomping Ground"
-        },
-        {
-          "Count": 3,
-          "CardName": "Valakut, the Molten Pinnacle"
-        },
-        {
-          "Count": 1,
-          "CardName": "Vibrance"
-        },
-        {
-          "Count": 2,
-          "CardName": "Windswept Heath"
-        },
-        {
-          "Count": 4,
-          "CardName": "Wooded Foothills"
-        },
-        {
-          "Count": 4,
-          "CardName": "Wrenn and Six"
-        },
-        {
-          "Count": 1,
-          "CardName": "Yavimaya, Cradle of Growth"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 1,
-          "CardName": "Collector Ouphe"
-        },
-        {
-          "Count": 4,
-          "CardName": "Damping Sphere"
-        },
-        {
-          "Count": 1,
-          "CardName": "Endurance"
-        },
-        {
-          "Count": 1,
-          "CardName": "Guerrilla Gorilla"
-        },
-        {
-          "Count": 2,
-          "CardName": "Pyroclasm"
-        },
-        {
-          "Count": 2,
-          "CardName": "Soulless Jailer"
-        },
-        {
-          "Count": 2,
-          "CardName": "Test of Courage"
-        },
-        {
-          "Count": 2,
-          "CardName": "Vexing Bauble"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "marcofabrizi",
-      "Result": "6th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_marcofabrizi",
-      "Mainboard": [
-        {
-          "Count": 3,
-          "CardName": "Bloodstained Mire"
-        },
-        {
-          "Count": 1,
-          "CardName": "Cling to Dust"
-        },
-        {
-          "Count": 2,
-          "CardName": "Counterspell"
-        },
-        {
-          "Count": 1,
-          "CardName": "Drown in the Loch"
-        },
-        {
-          "Count": 4,
-          "CardName": "Fatal Push"
-        },
-        {
-          "Count": 4,
-          "CardName": "Force of Negation"
-        },
-        {
-          "Count": 2,
-          "CardName": "Harbinger of the Seas"
-        },
-        {
-          "Count": 2,
-          "CardName": "Island"
-        },
-        {
-          "Count": 1,
-          "CardName": "Kaito, Bane of Nightmares"
-        },
-        {
-          "Count": 1,
-          "CardName": "Misty Rainforest"
-        },
-        {
-          "Count": 1,
-          "CardName": "Murktide Regent"
-        },
-        {
-          "Count": 2,
-          "CardName": "Orcish Bowmasters"
-        },
-        {
-          "Count": 1,
-          "CardName": "Otawara, Soaring City"
-        },
-        {
-          "Count": 4,
-          "CardName": "Polluted Delta"
-        },
-        {
-          "Count": 4,
-          "CardName": "Psychic Frog"
-        },
-        {
-          "Count": 4,
-          "CardName": "Quantum Riddler"
-        },
-        {
-          "Count": 1,
-          "CardName": "Sheoldred's Edict"
-        },
-        {
-          "Count": 2,
-          "CardName": "Sink into Stupor"
-        },
-        {
-          "Count": 2,
-          "CardName": "Spell Snare"
-        },
-        {
-          "Count": 3,
-          "CardName": "Subtlety"
-        },
-        {
-          "Count": 1,
-          "CardName": "Swamp"
-        },
-        {
-          "Count": 2,
-          "CardName": "Tamiyo, Inquisitive Student"
-        },
-        {
-          "Count": 1,
-          "CardName": "Theorist's Sanctum"
-        },
-        {
-          "Count": 4,
-          "CardName": "Thoughtseize"
-        },
-        {
-          "Count": 2,
-          "CardName": "Undercity Sewers"
-        },
-        {
-          "Count": 1,
-          "CardName": "Verdant Catacombs"
-        },
-        {
-          "Count": 4,
-          "CardName": "Watery Grave"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 3,
-          "CardName": "Consign to Memory"
-        },
-        {
-          "Count": 2,
-          "CardName": "Engineered Explosives"
-        },
-        {
-          "Count": 1,
-          "CardName": "Harbinger of the Seas"
-        },
-        {
-          "Count": 4,
-          "CardName": "Leyline of the Void"
-        },
-        {
-          "Count": 3,
-          "CardName": "Mystical Dispute"
-        },
-        {
-          "Count": 2,
-          "CardName": "Toxic Deluge"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "_EzMud1",
-      "Result": "7th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck__EzMud1",
-      "Mainboard": [
-        {
-          "Count": 4,
-          "CardName": "Arid Mesa"
-        },
-        {
-          "Count": 1,
-          "CardName": "Celestial Colonnade"
-        },
-        {
-          "Count": 4,
-          "CardName": "Day's Undoing"
-        },
-        {
-          "Count": 1,
-          "CardName": "Elegant Parlor"
         },
         {
           "Count": 4,
           "CardName": "Flooded Strand"
         },
         {
-          "Count": 4,
-          "CardName": "Galvanic Discharge"
-        },
-        {
           "Count": 1,
-          "CardName": "Geier Reach Sanitarium"
-        },
-        {
-          "Count": 1,
-          "CardName": "Hall of Storm Giants"
-        },
-        {
-          "Count": 2,
-          "CardName": "Hallowed Fountain"
-        },
-        {
-          "Count": 2,
-          "CardName": "Island"
-        },
-        {
-          "Count": 1,
-          "CardName": "Isochron Scepter"
-        },
-        {
-          "Count": 1,
-          "CardName": "Jace, the Mind Sculptor"
-        },
-        {
-          "Count": 1,
-          "CardName": "Meticulous Archive"
-        },
-        {
-          "Count": 1,
-          "CardName": "Monumental Henge"
+          "CardName": "Indatha Triome"
         },
         {
           "Count": 4,
-          "CardName": "Narset, Parter of Veils"
+          "CardName": "Leyline Binding"
         },
         {
           "Count": 4,
-          "CardName": "Orim's Chant"
+          "CardName": "Leyline of the Guildpact"
         },
         {
-          "Count": 2,
-          "CardName": "Plains"
+          "Count": 4,
+          "CardName": "Lightning Bolt"
+        },
+        {
+          "Count": 1,
+          "CardName": "Lush Portico"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mountain"
+        },
+        {
+          "Count": 1,
+          "CardName": "Pest Control"
         },
         {
           "Count": 3,
-          "CardName": "Prismatic Ending"
+          "CardName": "Phelia, Exuberant Shepherd"
         },
         {
           "Count": 1,
-          "CardName": "Razorgrass Ambush"
+          "CardName": "Plains"
         },
         {
-          "Count": 1,
-          "CardName": "Sacred Foundry"
+          "Count": 4,
+          "CardName": "Quantum Riddler"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ragavan, Nimble Pilferer"
+        },
+        {
+          "Count": 4,
+          "CardName": "Scion of Draco"
         },
         {
           "Count": 2,
-          "CardName": "Scalding Tarn"
-        },
-        {
-          "Count": 4,
-          "CardName": "Silence"
-        },
-        {
-          "Count": 1,
-          "CardName": "Sink into Stupor"
-        },
-        {
-          "Count": 1,
           "CardName": "Steam Vents"
         },
         {
-          "Count": 1,
-          "CardName": "Teferi, Hero of Dominaria"
+          "Count": 3,
+          "CardName": "Stubborn Denial"
         },
         {
-          "Count": 4,
+          "Count": 1,
           "CardName": "Teferi, Time Raveler"
         },
         {
           "Count": 1,
-          "CardName": "The Mind Stone"
+          "CardName": "Temple Garden"
         },
         {
-          "Count": 3,
-          "CardName": "Wrath of the Skies"
+          "Count": 4,
+          "CardName": "Territorial Kavu"
+        },
+        {
+          "Count": 1,
+          "CardName": "Thundering Falls"
+        },
+        {
+          "Count": 4,
+          "CardName": "Wooded Foothills"
         }
       ],
       "Sideboard": [
+        {
+          "Count": 1,
+          "CardName": "Brotherhood's End"
+        },
         {
           "Count": 3,
           "CardName": "Consign to Memory"
         },
         {
-          "Count": 4,
+          "Count": 3,
           "CardName": "Mystical Dispute"
         },
         {
-          "Count": 3,
-          "CardName": "Sanctifier en-Vec"
-        },
-        {
-          "Count": 3,
-          "CardName": "Sanctum Prelate"
+          "Count": 2,
+          "CardName": "Obsidian Charmaw"
         },
         {
           "Count": 1,
-          "CardName": "Supreme Verdict"
+          "CardName": "Rest in Peace"
         },
         {
           "Count": 1,
+          "CardName": "Teferi, Time Raveler"
+        },
+        {
+          "Count": 2,
+          "CardName": "Wear // Tear"
+        },
+        {
+          "Count": 2,
           "CardName": "Wrath of the Skies"
         }
       ]
@@ -1015,7 +1402,7 @@
     {
       "Date": "2026-12-17T14:00:00+00:00",
       "Player": "hugofreitas1",
-      "Result": "8th Place",
+      "Result": "11th Place",
       "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_hugofreitas1",
       "Mainboard": [
         {
@@ -1140,150 +1527,8 @@
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "MAFS",
-      "Result": "9th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_MAFS",
-      "Mainboard": [
-        {
-          "Count": 4,
-          "CardName": "Atraxa, Grand Unifier"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ephemerate"
-        },
-        {
-          "Count": 1,
-          "CardName": "Faithful Mending"
-        },
-        {
-          "Count": 4,
-          "CardName": "Fallaji Archaeologist"
-        },
-        {
-          "Count": 3,
-          "CardName": "Flooded Strand"
-        },
-        {
-          "Count": 2,
-          "CardName": "Force of Negation"
-        },
-        {
-          "Count": 1,
-          "CardName": "Godless Shrine"
-        },
-        {
-          "Count": 4,
-          "CardName": "Goryo's Vengeance"
-        },
-        {
-          "Count": 2,
-          "CardName": "Griselbrand"
-        },
-        {
-          "Count": 1,
-          "CardName": "Hallowed Fountain"
-        },
-        {
-          "Count": 1,
-          "CardName": "Island"
-        },
-        {
-          "Count": 2,
-          "CardName": "Kavaero, Mind-Bitten"
-        },
-        {
-          "Count": 1,
-          "CardName": "March of Otherworldly Light"
-        },
-        {
-          "Count": 4,
-          "CardName": "Marsh Flats"
-        },
-        {
-          "Count": 1,
-          "CardName": "Meticulous Archive"
-        },
-        {
-          "Count": 2,
-          "CardName": "Otherworldly Gaze"
-        },
-        {
-          "Count": 1,
-          "CardName": "Overgrown Tomb"
-        },
-        {
-          "Count": 1,
-          "CardName": "Plains"
-        },
-        {
-          "Count": 4,
-          "CardName": "Polluted Delta"
-        },
-        {
-          "Count": 2,
-          "CardName": "Prismatic Ending"
-        },
-        {
-          "Count": 4,
-          "CardName": "Psychic Frog"
-        },
-        {
-          "Count": 1,
-          "CardName": "Shadowy Backstreet"
-        },
-        {
-          "Count": 4,
-          "CardName": "Solitude"
-        },
-        {
-          "Count": 1,
-          "CardName": "Swamp"
-        },
-        {
-          "Count": 3,
-          "CardName": "Thoughtseize"
-        },
-        {
-          "Count": 1,
-          "CardName": "Undercity Sewers"
-        },
-        {
-          "Count": 1,
-          "CardName": "Watery Grave"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 3,
-          "CardName": "Consign to Memory"
-        },
-        {
-          "Count": 1,
-          "CardName": "Drannith Magistrate"
-        },
-        {
-          "Count": 4,
-          "CardName": "Mystical Dispute"
-        },
-        {
-          "Count": 2,
-          "CardName": "Quantum Riddler"
-        },
-        {
-          "Count": 2,
-          "CardName": "Teferi, Time Raveler"
-        },
-        {
-          "Count": 3,
-          "CardName": "Wrath of the Skies"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
       "Player": "Mistakenn",
-      "Result": "10th Place",
+      "Result": "12th Place",
       "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Mistakenn",
       "Mainboard": [
         {
@@ -1428,277 +1673,273 @@
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "jtl005",
-      "Result": "11th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_jtl005",
+      "Player": "Haaland",
+      "Result": "13th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Haaland",
       "Mainboard": [
         {
-          "Count": 2,
+          "Count": 3,
+          "CardName": "Arid Mesa"
+        },
+        {
+          "Count": 1,
+          "CardName": "Artist's Talent"
+        },
+        {
+          "Count": 1,
+          "CardName": "Blood Crypt"
+        },
+        {
+          "Count": 3,
           "CardName": "Bloodstained Mire"
         },
         {
           "Count": 4,
-          "CardName": "Counterspell"
-        },
-        {
-          "Count": 4,
-          "CardName": "Fatal Push"
+          "CardName": "Desperate Ritual"
         },
         {
           "Count": 1,
-          "CardName": "Flooded Strand"
+          "CardName": "Elegant Parlor"
         },
         {
           "Count": 4,
-          "CardName": "Force of Negation"
+          "CardName": "Hex Magic"
+        },
+        {
+          "Count": 4,
+          "CardName": "Manamorphose"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mountain"
+        },
+        {
+          "Count": 3,
+          "CardName": "Past in Flames"
+        },
+        {
+          "Count": 4,
+          "CardName": "Pyretic Ritual"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ral, Monsoon Mage"
         },
         {
           "Count": 1,
-          "CardName": "Harbinger of the Seas"
+          "CardName": "Raucous Theater"
+        },
+        {
+          "Count": 4,
+          "CardName": "Reckless Impulse"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ruby Medallion"
+        },
+        {
+          "Count": 1,
+          "CardName": "Sacred Foundry"
         },
         {
           "Count": 2,
-          "CardName": "Island"
-        },
-        {
-          "Count": 2,
-          "CardName": "Marsh Flats"
-        },
-        {
-          "Count": 2,
-          "CardName": "Orcish Bowmasters"
-        },
-        {
-          "Count": 1,
-          "CardName": "Otawara, Soaring City"
-        },
-        {
-          "Count": 4,
-          "CardName": "Polluted Delta"
-        },
-        {
-          "Count": 4,
-          "CardName": "Psychic Frog"
-        },
-        {
-          "Count": 4,
-          "CardName": "Quantum Riddler"
-        },
-        {
-          "Count": 1,
           "CardName": "Scalding Tarn"
         },
         {
           "Count": 2,
-          "CardName": "Sheoldred's Edict"
+          "CardName": "Twinned Vision"
         },
         {
           "Count": 2,
-          "CardName": "Sink into Stupor"
+          "CardName": "Valakut Awakening"
         },
         {
           "Count": 2,
-          "CardName": "Spell Snare"
-        },
-        {
-          "Count": 4,
-          "CardName": "Subtlety"
-        },
-        {
-          "Count": 1,
-          "CardName": "Swamp"
+          "CardName": "Wish"
         },
         {
           "Count": 3,
-          "CardName": "Tamiyo, Inquisitive Student"
+          "CardName": "Wooded Foothills"
+        },
+        {
+          "Count": 4,
+          "CardName": "Wrenn's Resolve"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 1,
+          "CardName": "Brotherhood's End"
+        },
+        {
+          "Count": 1,
+          "CardName": "Empty the Warrens"
+        },
+        {
+          "Count": 1,
+          "CardName": "Grapeshot"
+        },
+        {
+          "Count": 1,
+          "CardName": "Past in Flames"
+        },
+        {
+          "Count": 4,
+          "CardName": "Prismatic Ending"
         },
         {
           "Count": 4,
           "CardName": "Thoughtseize"
         },
         {
-          "Count": 2,
-          "CardName": "Undercity Sewers"
-        },
-        {
-          "Count": 4,
-          "CardName": "Watery Grave"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 1,
-          "CardName": "Bloodchief's Thirst"
-        },
-        {
-          "Count": 4,
-          "CardName": "Consign to Memory"
-        },
-        {
-          "Count": 2,
-          "CardName": "Engineered Explosives"
-        },
-        {
-          "Count": 1,
-          "CardName": "Harbinger of the Seas"
-        },
-        {
           "Count": 3,
-          "CardName": "Leyline of the Void"
-        },
-        {
-          "Count": 1,
-          "CardName": "Mystical Dispute"
-        },
-        {
-          "Count": 2,
-          "CardName": "Orcish Bowmasters"
-        },
-        {
-          "Count": 1,
-          "CardName": "Spell Pierce"
+          "CardName": "Wear // Tear"
         }
       ]
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "_Falcon_",
-      "Result": "12th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck__Falcon_",
+      "Player": "makaaaa",
+      "Result": "14th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_makaaaa",
       "Mainboard": [
         {
-          "Count": 2,
-          "CardName": "Bloodstained Mire"
-        },
-        {
           "Count": 4,
-          "CardName": "Counterspell"
-        },
-        {
-          "Count": 4,
-          "CardName": "Fatal Push"
+          "CardName": "Ajani, Nacatl Pariah"
         },
         {
           "Count": 3,
-          "CardName": "Force of Negation"
+          "CardName": "Arena of Glory"
         },
         {
-          "Count": 2,
-          "CardName": "Harbinger of the Seas"
-        },
-        {
-          "Count": 2,
-          "CardName": "Island"
+          "Count": 4,
+          "CardName": "Arid Mesa"
         },
         {
           "Count": 1,
-          "CardName": "Kaito, Bane of Nightmares"
+          "CardName": "Blood Moon"
+        },
+        {
+          "Count": 3,
+          "CardName": "Captain James T. Kirk"
         },
         {
           "Count": 2,
+          "CardName": "Elegant Parlor"
+        },
+        {
+          "Count": 3,
+          "CardName": "Flooded Strand"
+        },
+        {
+          "Count": 4,
+          "CardName": "Galvanic Discharge"
+        },
+        {
+          "Count": 3,
+          "CardName": "Goblin Bombardment"
+        },
+        {
+          "Count": 4,
+          "CardName": "Guide of Souls"
+        },
+        {
+          "Count": 2,
+          "CardName": "Lightning Bolt"
+        },
+        {
+          "Count": 4,
           "CardName": "Marsh Flats"
         },
         {
-          "Count": 2,
-          "CardName": "Misty Rainforest"
-        },
-        {
-          "Count": 4,
-          "CardName": "Orcish Bowmasters"
-        },
-        {
           "Count": 1,
-          "CardName": "Otawara, Soaring City"
+          "CardName": "Mountain"
         },
         {
           "Count": 4,
-          "CardName": "Polluted Delta"
-        },
-        {
-          "Count": 4,
-          "CardName": "Psychic Frog"
-        },
-        {
-          "Count": 4,
-          "CardName": "Quantum Riddler"
+          "CardName": "Ocelot Pride"
         },
         {
           "Count": 3,
-          "CardName": "Sheoldred's Edict"
-        },
-        {
-          "Count": 2,
-          "CardName": "Sink into Stupor"
-        },
-        {
-          "Count": 2,
-          "CardName": "Spell Snare"
-        },
-        {
-          "Count": 3,
-          "CardName": "Subtlety"
-        },
-        {
-          "Count": 1,
-          "CardName": "Swamp"
-        },
-        {
-          "Count": 1,
-          "CardName": "Theorist's Sanctum"
+          "CardName": "Plains"
         },
         {
           "Count": 4,
-          "CardName": "Thoughtseize"
-        },
-        {
-          "Count": 2,
-          "CardName": "Undercity Sewers"
+          "CardName": "Ragavan, Nimble Pilferer"
         },
         {
           "Count": 3,
-          "CardName": "Watery Grave"
+          "CardName": "Sacred Foundry"
+        },
+        {
+          "Count": 3,
+          "CardName": "Seasoned Pyromancer"
+        },
+        {
+          "Count": 1,
+          "CardName": "Thraben Charm"
+        },
+        {
+          "Count": 4,
+          "CardName": "Voice of Victory"
         }
       ],
       "Sideboard": [
         {
-          "Count": 4,
-          "CardName": "Consign to Memory"
-        },
-        {
-          "Count": 3,
-          "CardName": "Engineered Explosives"
-        },
-        {
-          "Count": 4,
-          "CardName": "Leyline of the Void"
-        },
-        {
-          "Count": 3,
-          "CardName": "Mystical Dispute"
+          "Count": 2,
+          "CardName": "Blood Moon"
         },
         {
           "Count": 1,
-          "CardName": "Requiting Hex"
+          "CardName": "Celestial Purge"
+        },
+        {
+          "Count": 2,
+          "CardName": "High Noon"
+        },
+        {
+          "Count": 2,
+          "CardName": "Obsidian Charmaw"
+        },
+        {
+          "Count": 1,
+          "CardName": "Orim's Chant"
+        },
+        {
+          "Count": 1,
+          "CardName": "Rest in Peace"
+        },
+        {
+          "Count": 2,
+          "CardName": "Sanctifier en-Vec"
+        },
+        {
+          "Count": 1,
+          "CardName": "The Legend of Roku"
+        },
+        {
+          "Count": 1,
+          "CardName": "Wear // Tear"
+        },
+        {
+          "Count": 2,
+          "CardName": "Wrath of the Skies"
         }
       ]
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "Matts",
-      "Result": "13th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Matts",
+      "Player": "JhonnySeJugar",
+      "Result": "15th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_JhonnySeJugar",
       "Mainboard": [
         {
-          "Count": 4,
-          "CardName": "Anthropological Mission"
-        },
-        {
           "Count": 2,
-          "CardName": "Boomerang Basics"
+          "CardName": "Arcbound Ravager"
         },
         {
-          "Count": 4,
-          "CardName": "Cori-Steel Cutter"
+          "Count": 3,
+          "CardName": "Claws of Gix"
         },
         {
           "Count": 3,
@@ -1706,15 +1947,19 @@
         },
         {
           "Count": 4,
-          "CardName": "Fiery Islet"
+          "CardName": "Engineered Explosives"
         },
         {
           "Count": 3,
-          "CardName": "Galvanic Blast"
+          "CardName": "Fiery Islet"
         },
         {
-          "Count": 1,
+          "Count": 2,
           "CardName": "Island"
+        },
+        {
+          "Count": 4,
+          "CardName": "Kappa Cannoneer"
         },
         {
           "Count": 3,
@@ -1725,20 +1970,20 @@
           "CardName": "Mishra's Bauble"
         },
         {
-          "Count": 3,
-          "CardName": "Mox Amber"
-        },
-        {
           "Count": 4,
           "CardName": "Mox Opal"
         },
         {
-          "Count": 3,
-          "CardName": "Preordain"
+          "Count": 4,
+          "CardName": "Pinnacle Emissary"
         },
         {
-          "Count": 4,
-          "CardName": "Repeal"
+          "Count": 1,
+          "CardName": "Pithing Needle"
+        },
+        {
+          "Count": 1,
+          "CardName": "Shadowspear"
         },
         {
           "Count": 2,
@@ -1749,30 +1994,90 @@
           "CardName": "Sink into Stupor"
         },
         {
-          "Count": 4,
+          "Count": 1,
+          "CardName": "Skateboard"
+        },
+        {
+          "Count": 3,
           "CardName": "Spirebluff Canal"
         },
         {
-          "Count": 1,
+          "Count": 2,
           "CardName": "Steam Vents"
         },
         {
           "Count": 4,
-          "CardName": "Tamiyo, Inquisitive Student"
-        },
-        {
-          "Count": 1,
           "CardName": "Tormod's Crypt"
         },
         {
           "Count": 4,
           "CardName": "Urza's Saga"
+        },
+        {
+          "Count": 4,
+          "CardName": "Weapons Manufacturing"
         }
       ],
       "Sideboard": [
         {
-          "Count": 4,
+          "Count": 2,
+          "CardName": "Blood Moon"
+        },
+        {
+          "Count": 3,
           "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 2,
+          "CardName": "Damping Sphere"
+        },
+        {
+          "Count": 2,
+          "CardName": "Force of Negation"
+        },
+        {
+          "Count": 3,
+          "CardName": "Galvanic Blast"
+        },
+        {
+          "Count": 1,
+          "CardName": "Harbinger of the Seas"
+        },
+        {
+          "Count": 1,
+          "CardName": "Vexing Bauble"
+        },
+        {
+          "Count": 1,
+          "CardName": "Whipflare"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "MAFS",
+      "Result": "16th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_MAFS",
+      "Mainboard": [
+        {
+          "Count": 4,
+          "CardName": "Atraxa, Grand Unifier"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ephemerate"
+        },
+        {
+          "Count": 1,
+          "CardName": "Faithful Mending"
+        },
+        {
+          "Count": 4,
+          "CardName": "Fallaji Archaeologist"
+        },
+        {
+          "Count": 3,
+          "CardName": "Flooded Strand"
         },
         {
           "Count": 2,
@@ -1780,675 +2085,87 @@
         },
         {
           "Count": 1,
-          "CardName": "Galvanic Blast"
+          "CardName": "Godless Shrine"
         },
         {
-          "Count": 1,
-          "CardName": "Grafdigger's Cage"
+          "Count": 4,
+          "CardName": "Goryo's Vengeance"
         },
         {
           "Count": 2,
-          "CardName": "Harbinger of the Seas"
+          "CardName": "Griselbrand"
         },
         {
           "Count": 1,
-          "CardName": "Mystical Dispute"
+          "CardName": "Hallowed Fountain"
         },
         {
           "Count": 1,
-          "CardName": "Pithing Needle"
+          "CardName": "Island"
         },
         {
           "Count": 2,
-          "CardName": "Pyroclasm"
+          "CardName": "Kavaero, Mind-Bitten"
         },
         {
           "Count": 1,
-          "CardName": "Soul-Guide Lantern"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "yPrincipe",
-      "Result": "14th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_yPrincipe",
-      "Mainboard": [
-        {
-          "Count": 1,
-          "CardName": "Aftermath Analyst"
+          "CardName": "March of Otherworldly Light"
         },
         {
           "Count": 4,
-          "CardName": "Amulet of Vigor"
-        },
-        {
-          "Count": 4,
-          "CardName": "Arboreal Grazer"
-        },
-        {
-          "Count": 3,
-          "CardName": "Boseiju, Who Endures"
-        },
-        {
-          "Count": 4,
-          "CardName": "Crumbling Vestige"
-        },
-        {
-          "Count": 1,
-          "CardName": "Cultivator Colossus"
-        },
-        {
-          "Count": 1,
-          "CardName": "Echoing Deeps"
-        },
-        {
-          "Count": 4,
-          "CardName": "Explore"
-        },
-        {
-          "Count": 3,
-          "CardName": "Forest"
-        },
-        {
-          "Count": 2,
-          "CardName": "Genesis Device"
-        },
-        {
-          "Count": 2,
-          "CardName": "Green Sun's Zenith"
-        },
-        {
-          "Count": 3,
-          "CardName": "Gruul Turf"
-        },
-        {
-          "Count": 1,
-          "CardName": "Hanweir Battlements"
-        },
-        {
-          "Count": 1,
-          "CardName": "Mirrorpool"
-        },
-        {
-          "Count": 3,
-          "CardName": "Primeval Titan"
-        },
-        {
-          "Count": 1,
-          "CardName": "Roiling Canopy"
-        },
-        {
-          "Count": 3,
-          "CardName": "Scapeshift"
-        },
-        {
-          "Count": 1,
-          "CardName": "Shifting Woodland"
-        },
-        {
-          "Count": 4,
-          "CardName": "Simic Growth Chamber"
-        },
-        {
-          "Count": 4,
-          "CardName": "Spelunking"
-        },
-        {
-          "Count": 2,
-          "CardName": "Summoner's Pact"
-        },
-        {
-          "Count": 1,
-          "CardName": "The Mycosynth Gardens"
-        },
-        {
-          "Count": 1,
-          "CardName": "Tolaria West"
-        },
-        {
-          "Count": 4,
-          "CardName": "Urza's Saga"
-        },
-        {
-          "Count": 1,
-          "CardName": "Vesuva"
-        },
-        {
-          "Count": 1,
-          "CardName": "Yavimaya, Cradle of Growth"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 1,
-          "CardName": "Bojuka Bog"
-        },
-        {
-          "Count": 1,
-          "CardName": "Boseiju, Who Endures"
-        },
-        {
-          "Count": 3,
-          "CardName": "Dismember"
-        },
-        {
-          "Count": 1,
-          "CardName": "Engineered Explosives"
-        },
-        {
-          "Count": 2,
-          "CardName": "Force of Vigor"
-        },
-        {
-          "Count": 1,
-          "CardName": "Otawara, Soaring City"
-        },
-        {
-          "Count": 3,
-          "CardName": "Surgical Extraction"
-        },
-        {
-          "Count": 3,
-          "CardName": "Trinisphere"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "Nuserdog",
-      "Result": "15th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Nuserdog",
-      "Mainboard": [
-        {
-          "Count": 2,
-          "CardName": "Arena of Glory"
-        },
-        {
-          "Count": 4,
-          "CardName": "Arid Mesa"
-        },
-        {
-          "Count": 1,
-          "CardName": "Blood Crypt"
-        },
-        {
-          "Count": 1,
-          "CardName": "Consign to Memory"
-        },
-        {
-          "Count": 4,
-          "CardName": "Flooded Strand"
-        },
-        {
-          "Count": 1,
-          "CardName": "Indatha Triome"
-        },
-        {
-          "Count": 4,
-          "CardName": "Leyline Binding"
-        },
-        {
-          "Count": 4,
-          "CardName": "Leyline of the Guildpact"
-        },
-        {
-          "Count": 4,
-          "CardName": "Lightning Bolt"
-        },
-        {
-          "Count": 1,
-          "CardName": "Lush Portico"
-        },
-        {
-          "Count": 1,
-          "CardName": "Mountain"
-        },
-        {
-          "Count": 1,
-          "CardName": "Pest Control"
-        },
-        {
-          "Count": 3,
-          "CardName": "Phelia, Exuberant Shepherd"
-        },
-        {
-          "Count": 1,
-          "CardName": "Plains"
-        },
-        {
-          "Count": 4,
-          "CardName": "Quantum Riddler"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ragavan, Nimble Pilferer"
-        },
-        {
-          "Count": 4,
-          "CardName": "Scion of Draco"
-        },
-        {
-          "Count": 2,
-          "CardName": "Steam Vents"
-        },
-        {
-          "Count": 3,
-          "CardName": "Stubborn Denial"
-        },
-        {
-          "Count": 1,
-          "CardName": "Teferi, Time Raveler"
-        },
-        {
-          "Count": 1,
-          "CardName": "Temple Garden"
-        },
-        {
-          "Count": 4,
-          "CardName": "Territorial Kavu"
-        },
-        {
-          "Count": 1,
-          "CardName": "Thundering Falls"
-        },
-        {
-          "Count": 4,
-          "CardName": "Wooded Foothills"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 1,
-          "CardName": "Brotherhood's End"
-        },
-        {
-          "Count": 3,
-          "CardName": "Consign to Memory"
-        },
-        {
-          "Count": 3,
-          "CardName": "Mystical Dispute"
-        },
-        {
-          "Count": 2,
-          "CardName": "Obsidian Charmaw"
-        },
-        {
-          "Count": 1,
-          "CardName": "Rest in Peace"
-        },
-        {
-          "Count": 1,
-          "CardName": "Teferi, Time Raveler"
-        },
-        {
-          "Count": 2,
-          "CardName": "Wear // Tear"
-        },
-        {
-          "Count": 2,
-          "CardName": "Wrath of the Skies"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "Sorathrix",
-      "Result": "16th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Sorathrix",
-      "Mainboard": [
-        {
-          "Count": 4,
-          "CardName": "Ajani, Nacatl Pariah"
-        },
-        {
-          "Count": 3,
-          "CardName": "Arena of Glory"
-        },
-        {
-          "Count": 4,
-          "CardName": "Arid Mesa"
-        },
-        {
-          "Count": 1,
-          "CardName": "Blood Moon"
-        },
-        {
-          "Count": 3,
-          "CardName": "Captain James T. Kirk"
-        },
-        {
-          "Count": 1,
-          "CardName": "Dalkovan Encampment"
-        },
-        {
-          "Count": 2,
-          "CardName": "Elegant Parlor"
-        },
-        {
-          "Count": 1,
-          "CardName": "Flooded Strand"
-        },
-        {
-          "Count": 4,
-          "CardName": "Galvanic Discharge"
-        },
-        {
-          "Count": 3,
-          "CardName": "Goblin Bombardment"
-        },
-        {
-          "Count": 4,
-          "CardName": "Guide of Souls"
-        },
-        {
-          "Count": 2,
-          "CardName": "Lightning Bolt"
-        },
-        {
-          "Count": 3,
           "CardName": "Marsh Flats"
         },
         {
           "Count": 1,
-          "CardName": "Mountain"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ocelot Pride"
+          "CardName": "Meticulous Archive"
         },
         {
           "Count": 2,
+          "CardName": "Otherworldly Gaze"
+        },
+        {
+          "Count": 1,
+          "CardName": "Overgrown Tomb"
+        },
+        {
+          "Count": 1,
           "CardName": "Plains"
         },
         {
           "Count": 4,
-          "CardName": "Ragavan, Nimble Pilferer"
-        },
-        {
-          "Count": 1,
-          "CardName": "Ranger-Captain of Eos"
-        },
-        {
-          "Count": 3,
-          "CardName": "Sacred Foundry"
+          "CardName": "Polluted Delta"
         },
         {
           "Count": 2,
-          "CardName": "Seasoned Pyromancer"
-        },
-        {
-          "Count": 1,
-          "CardName": "Thraben Charm"
+          "CardName": "Prismatic Ending"
         },
         {
           "Count": 4,
-          "CardName": "Voice of Victory"
-        },
-        {
-          "Count": 3,
-          "CardName": "Windswept Heath"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 1,
-          "CardName": "Blood Moon"
+          "CardName": "Psychic Frog"
         },
         {
           "Count": 1,
-          "CardName": "Celestial Purge"
-        },
-        {
-          "Count": 2,
-          "CardName": "Deafening Silence"
-        },
-        {
-          "Count": 1,
-          "CardName": "Meltdown"
-        },
-        {
-          "Count": 1,
-          "CardName": "Obsidian Charmaw"
-        },
-        {
-          "Count": 2,
-          "CardName": "Orim's Chant"
-        },
-        {
-          "Count": 2,
-          "CardName": "Rest in Peace"
-        },
-        {
-          "Count": 1,
-          "CardName": "Surgical Extraction"
-        },
-        {
-          "Count": 2,
-          "CardName": "Wear // Tear"
-        },
-        {
-          "Count": 2,
-          "CardName": "Wrath of the Skies"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "DJK3V1N",
-      "Result": "17th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_DJK3V1N",
-      "Mainboard": [
-        {
-          "Count": 1,
-          "CardName": "Abstergo Entertainment"
-        },
-        {
-          "Count": 1,
-          "CardName": "All Is Dust"
+          "CardName": "Shadowy Backstreet"
         },
         {
           "Count": 4,
-          "CardName": "Chalice of the Void"
-        },
-        {
-          "Count": 4,
-          "CardName": "Devourer of Destiny"
-        },
-        {
-          "Count": 2,
-          "CardName": "Dismember"
-        },
-        {
-          "Count": 4,
-          "CardName": "Eldrazi Temple"
-        },
-        {
-          "Count": 4,
-          "CardName": "Expedition Map"
-        },
-        {
-          "Count": 3,
-          "CardName": "Glaring Fleshraker"
-        },
-        {
-          "Count": 4,
-          "CardName": "Karn, the Great Creator"
-        },
-        {
-          "Count": 4,
-          "CardName": "Kozilek's Command"
-        },
-        {
-          "Count": 4,
-          "CardName": "Mind Stone"
+          "CardName": "Solitude"
         },
         {
           "Count": 1,
           "CardName": "Swamp"
         },
         {
-          "Count": 2,
-          "CardName": "Thought-Knot Seer"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ugin's Labyrinth"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ugin, Eye of the Storms"
-        },
-        {
-          "Count": 4,
-          "CardName": "Urza's Mine"
-        },
-        {
-          "Count": 4,
-          "CardName": "Urza's Power Plant"
-        },
-        {
-          "Count": 4,
-          "CardName": "Urza's Tower"
-        },
-        {
-          "Count": 2,
-          "CardName": "Warping Wail"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 1,
-          "CardName": "Cityscape Leveler"
-        },
-        {
-          "Count": 2,
-          "CardName": "Disruptor Flute"
-        },
-        {
-          "Count": 1,
-          "CardName": "Ensnaring Bridge"
-        },
-        {
-          "Count": 1,
-          "CardName": "Extinguisher Battleship"
-        },
-        {
-          "Count": 1,
-          "CardName": "Grafdigger's Cage"
-        },
-        {
-          "Count": 2,
-          "CardName": "Karn, Argent Defender"
-        },
-        {
-          "Count": 1,
-          "CardName": "Liquimetal Coating"
-        },
-        {
-          "Count": 1,
-          "CardName": "The Filigree Sylex"
-        },
-        {
-          "Count": 1,
-          "CardName": "The Stone Brain"
-        },
-        {
-          "Count": 1,
-          "CardName": "Tormod's Crypt"
-        },
-        {
-          "Count": 1,
-          "CardName": "Torpor Orb"
-        },
-        {
-          "Count": 1,
-          "CardName": "Trinisphere"
-        },
-        {
-          "Count": 1,
-          "CardName": "Walking Ballista"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "Danielpena397",
-      "Result": "18th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Danielpena397",
-      "Mainboard": [
-        {
           "Count": 3,
-          "CardName": "Arid Mesa"
-        },
-        {
-          "Count": 3,
-          "CardName": "Bloodstained Mire"
-        },
-        {
-          "Count": 4,
-          "CardName": "Cori-Steel Cutter"
-        },
-        {
-          "Count": 4,
-          "CardName": "Dragon's Rage Channeler"
-        },
-        {
-          "Count": 3,
-          "CardName": "Expressive Iteration"
-        },
-        {
-          "Count": 2,
-          "CardName": "Fiery Islet"
-        },
-        {
-          "Count": 4,
-          "CardName": "Lava Dart"
-        },
-        {
-          "Count": 4,
-          "CardName": "Lightning Bolt"
-        },
-        {
-          "Count": 4,
-          "CardName": "Mishra's Bauble"
-        },
-        {
-          "Count": 4,
-          "CardName": "Monastery Swiftspear"
-        },
-        {
-          "Count": 3,
-          "CardName": "Mountain"
-        },
-        {
-          "Count": 4,
-          "CardName": "Mutagenic Growth"
-        },
-        {
-          "Count": 4,
-          "CardName": "Preordain"
-        },
-        {
-          "Count": 3,
-          "CardName": "Scalding Tarn"
-        },
-        {
-          "Count": 4,
-          "CardName": "Slickshot Show-Off"
-        },
-        {
-          "Count": 3,
-          "CardName": "Steam Vents"
+          "CardName": "Thoughtseize"
         },
         {
           "Count": 1,
-          "CardName": "Thundering Falls"
+          "CardName": "Undercity Sewers"
         },
         {
-          "Count": 3,
-          "CardName": "Violent Urge"
+          "Count": 1,
+          "CardName": "Watery Grave"
         }
       ],
       "Sideboard": [
@@ -2457,413 +2174,23 @@
           "CardName": "Consign to Memory"
         },
         {
-          "Count": 2,
-          "CardName": "Into the Flood Maw"
+          "Count": 1,
+          "CardName": "Drannith Magistrate"
         },
         {
-          "Count": 1,
-          "CardName": "Meltdown"
-        },
-        {
-          "Count": 1,
+          "Count": 4,
           "CardName": "Mystical Dispute"
         },
         {
           "Count": 2,
-          "CardName": "Spell Pierce"
-        },
-        {
-          "Count": 2,
-          "CardName": "Tormod's Crypt"
-        },
-        {
-          "Count": 4,
-          "CardName": "Unholy Heat"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "Pleyboy",
-      "Result": "19th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Pleyboy",
-      "Mainboard": [
-        {
-          "Count": 2,
-          "CardName": "Arena of Glory"
-        },
-        {
-          "Count": 4,
-          "CardName": "Arid Mesa"
-        },
-        {
-          "Count": 1,
-          "CardName": "Blood Crypt"
-        },
-        {
-          "Count": 1,
-          "CardName": "Consign to Memory"
-        },
-        {
-          "Count": 4,
-          "CardName": "Flooded Strand"
-        },
-        {
-          "Count": 1,
-          "CardName": "Indatha Triome"
-        },
-        {
-          "Count": 4,
-          "CardName": "Leyline Binding"
-        },
-        {
-          "Count": 4,
-          "CardName": "Leyline of the Guildpact"
-        },
-        {
-          "Count": 4,
-          "CardName": "Lightning Bolt"
-        },
-        {
-          "Count": 1,
-          "CardName": "Lush Portico"
-        },
-        {
-          "Count": 1,
-          "CardName": "Mountain"
-        },
-        {
-          "Count": 2,
-          "CardName": "Pest Control"
-        },
-        {
-          "Count": 3,
-          "CardName": "Phelia, Exuberant Shepherd"
-        },
-        {
-          "Count": 1,
-          "CardName": "Plains"
-        },
-        {
-          "Count": 4,
           "CardName": "Quantum Riddler"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ragavan, Nimble Pilferer"
-        },
-        {
-          "Count": 4,
-          "CardName": "Scion of Draco"
-        },
-        {
-          "Count": 2,
-          "CardName": "Steam Vents"
-        },
-        {
-          "Count": 3,
-          "CardName": "Stubborn Denial"
-        },
-        {
-          "Count": 1,
-          "CardName": "Temple Garden"
-        },
-        {
-          "Count": 4,
-          "CardName": "Territorial Kavu"
-        },
-        {
-          "Count": 1,
-          "CardName": "Thundering Falls"
-        },
-        {
-          "Count": 4,
-          "CardName": "Wooded Foothills"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 2,
-          "CardName": "Brotherhood's End"
-        },
-        {
-          "Count": 3,
-          "CardName": "Consign to Memory"
-        },
-        {
-          "Count": 1,
-          "CardName": "High Noon"
-        },
-        {
-          "Count": 2,
-          "CardName": "Mystical Dispute"
-        },
-        {
-          "Count": 2,
-          "CardName": "Obsidian Charmaw"
-        },
-        {
-          "Count": 1,
-          "CardName": "Rest in Peace"
         },
         {
           "Count": 2,
           "CardName": "Teferi, Time Raveler"
         },
         {
-          "Count": 2,
-          "CardName": "Wear // Tear"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "novaschin22",
-      "Result": "20th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_novaschin22",
-      "Mainboard": [
-        {
-          "Count": 4,
-          "CardName": "Ajani, Nacatl Pariah"
-        },
-        {
           "Count": 3,
-          "CardName": "Arena of Glory"
-        },
-        {
-          "Count": 4,
-          "CardName": "Arid Mesa"
-        },
-        {
-          "Count": 1,
-          "CardName": "Blood Moon"
-        },
-        {
-          "Count": 3,
-          "CardName": "Captain James T. Kirk"
-        },
-        {
-          "Count": 2,
-          "CardName": "Elegant Parlor"
-        },
-        {
-          "Count": 3,
-          "CardName": "Flooded Strand"
-        },
-        {
-          "Count": 4,
-          "CardName": "Galvanic Discharge"
-        },
-        {
-          "Count": 3,
-          "CardName": "Goblin Bombardment"
-        },
-        {
-          "Count": 4,
-          "CardName": "Guide of Souls"
-        },
-        {
-          "Count": 2,
-          "CardName": "Lightning Bolt"
-        },
-        {
-          "Count": 4,
-          "CardName": "Marsh Flats"
-        },
-        {
-          "Count": 1,
-          "CardName": "Mountain"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ocelot Pride"
-        },
-        {
-          "Count": 3,
-          "CardName": "Plains"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ragavan, Nimble Pilferer"
-        },
-        {
-          "Count": 3,
-          "CardName": "Sacred Foundry"
-        },
-        {
-          "Count": 3,
-          "CardName": "Seasoned Pyromancer"
-        },
-        {
-          "Count": 1,
-          "CardName": "Thraben Charm"
-        },
-        {
-          "Count": 4,
-          "CardName": "Voice of Victory"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 2,
-          "CardName": "Blood Moon"
-        },
-        {
-          "Count": 1,
-          "CardName": "Celestial Purge"
-        },
-        {
-          "Count": 2,
-          "CardName": "High Noon"
-        },
-        {
-          "Count": 2,
-          "CardName": "Obsidian Charmaw"
-        },
-        {
-          "Count": 1,
-          "CardName": "Prismatic Ending"
-        },
-        {
-          "Count": 1,
-          "CardName": "Rest in Peace"
-        },
-        {
-          "Count": 2,
-          "CardName": "Sanctifier en-Vec"
-        },
-        {
-          "Count": 1,
-          "CardName": "Wear // Tear"
-        },
-        {
-          "Count": 2,
-          "CardName": "Wrath of the Skies"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "ChuChuMTFKR",
-      "Result": "21st Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_ChuChuMTFKR",
-      "Mainboard": [
-        {
-          "Count": 4,
-          "CardName": "Ajani, Nacatl Pariah"
-        },
-        {
-          "Count": 2,
-          "CardName": "Arena of Glory"
-        },
-        {
-          "Count": 4,
-          "CardName": "Arid Mesa"
-        },
-        {
-          "Count": 1,
-          "CardName": "Blood Moon"
-        },
-        {
-          "Count": 3,
-          "CardName": "Captain James T. Kirk"
-        },
-        {
-          "Count": 2,
-          "CardName": "Elegant Parlor"
-        },
-        {
-          "Count": 3,
-          "CardName": "Flooded Strand"
-        },
-        {
-          "Count": 4,
-          "CardName": "Galvanic Discharge"
-        },
-        {
-          "Count": 3,
-          "CardName": "Goblin Bombardment"
-        },
-        {
-          "Count": 4,
-          "CardName": "Guide of Souls"
-        },
-        {
-          "Count": 2,
-          "CardName": "Lightning Bolt"
-        },
-        {
-          "Count": 4,
-          "CardName": "Marsh Flats"
-        },
-        {
-          "Count": 1,
-          "CardName": "Mountain"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ocelot Pride"
-        },
-        {
-          "Count": 3,
-          "CardName": "Plains"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ragavan, Nimble Pilferer"
-        },
-        {
-          "Count": 3,
-          "CardName": "Sacred Foundry"
-        },
-        {
-          "Count": 3,
-          "CardName": "Seasoned Pyromancer"
-        },
-        {
-          "Count": 1,
-          "CardName": "Static Prison"
-        },
-        {
-          "Count": 1,
-          "CardName": "Thraben Charm"
-        },
-        {
-          "Count": 4,
-          "CardName": "Voice of Victory"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 1,
-          "CardName": "Blood Moon"
-        },
-        {
-          "Count": 1,
-          "CardName": "Celestial Purge"
-        },
-        {
-          "Count": 2,
-          "CardName": "Prismatic Ending"
-        },
-        {
-          "Count": 2,
-          "CardName": "Sanctifier en-Vec"
-        },
-        {
-          "Count": 2,
-          "CardName": "Surgical Extraction"
-        },
-        {
-          "Count": 1,
-          "CardName": "Wear // Tear"
-        },
-        {
-          "Count": 4,
-          "CardName": "White Orchid Phantom"
-        },
-        {
-          "Count": 2,
           "CardName": "Wrath of the Skies"
         }
       ]
@@ -2871,7 +2198,7 @@
     {
       "Date": "2026-12-17T14:00:00+00:00",
       "Player": "NickBolas90",
-      "Result": "22nd Place",
+      "Result": "17th Place",
       "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_NickBolas90",
       "Mainboard": [
         {
@@ -3028,150 +2355,288 @@
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "mami",
-      "Result": "23rd Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_mami",
+      "Player": "Capitano_CL",
+      "Result": "18th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Capitano_CL",
       "Mainboard": [
         {
-          "Count": 4,
-          "CardName": "Ajani, Nacatl Pariah"
-        },
-        {
-          "Count": 4,
+          "Count": 2,
           "CardName": "Arid Mesa"
         },
         {
-          "Count": 1,
-          "CardName": "Bitter Triumph"
+          "Count": 2,
+          "CardName": "Artist's Talent"
         },
         {
-          "Count": 1,
-          "CardName": "Blood Crypt"
-        },
-        {
-          "Count": 4,
+          "Count": 3,
           "CardName": "Bloodstained Mire"
         },
         {
-          "Count": 1,
-          "CardName": "Dalkovan Encampment"
+          "Count": 4,
+          "CardName": "Desperate Ritual"
         },
         {
           "Count": 1,
           "CardName": "Elegant Parlor"
         },
         {
-          "Count": 2,
-          "CardName": "Fatal Push"
-        },
-        {
-          "Count": 3,
-          "CardName": "Goblin Bombardment"
+          "Count": 1,
+          "CardName": "Gemstone Caverns"
         },
         {
           "Count": 1,
-          "CardName": "Godless Shrine"
+          "CardName": "Grapeshot"
         },
         {
           "Count": 4,
-          "CardName": "Guide of Souls"
-        },
-        {
-          "Count": 1,
-          "CardName": "Inquisition of Kozilek"
+          "CardName": "Hex Magic"
         },
         {
           "Count": 4,
-          "CardName": "Marsh Flats"
+          "CardName": "Manamorphose"
         },
         {
-          "Count": 1,
+          "Count": 4,
           "CardName": "Mountain"
         },
         {
-          "Count": 2,
-          "CardName": "Ob Nixilis, the Adversary"
+          "Count": 3,
+          "CardName": "Past in Flames"
         },
         {
           "Count": 4,
-          "CardName": "Ocelot Pride"
+          "CardName": "Pyretic Ritual"
         },
         {
-          "Count": 2,
-          "CardName": "Orcish Bowmasters"
+          "Count": 4,
+          "CardName": "Ral, Monsoon Mage"
         },
         {
-          "Count": 2,
-          "CardName": "Plains"
-        },
-        {
-          "Count": 3,
-          "CardName": "Prismatic Ending"
+          "Count": 1,
+          "CardName": "Raucous Theater"
         },
         {
           "Count": 3,
-          "CardName": "Ragavan, Nimble Pilferer"
+          "CardName": "Reckless Impulse"
         },
         {
-          "Count": 2,
+          "Count": 4,
+          "CardName": "Ruby Medallion"
+        },
+        {
+          "Count": 1,
           "CardName": "Sacred Foundry"
         },
         {
-          "Count": 4,
-          "CardName": "Seasoned Pyromancer"
+          "Count": 3,
+          "CardName": "Scalding Tarn"
         },
         {
           "Count": 1,
-          "CardName": "Shadowy Backstreet"
+          "CardName": "Steam Vents"
         },
         {
           "Count": 1,
-          "CardName": "Swamp"
+          "CardName": "Sunbaked Canyon"
         },
         {
-          "Count": 4,
-          "CardName": "Thoughtseize"
+          "Count": 2,
+          "CardName": "Twinned Vision"
+        },
+        {
+          "Count": 2,
+          "CardName": "Valakut Awakening"
+        },
+        {
+          "Count": 2,
+          "CardName": "Wish"
+        },
+        {
+          "Count": 3,
+          "CardName": "Wrenn's Resolve"
         }
       ],
       "Sideboard": [
         {
           "Count": 1,
-          "CardName": "Bitter Triumph"
-        },
-        {
-          "Count": 2,
-          "CardName": "Blood Moon"
+          "CardName": "Empty the Warrens"
         },
         {
           "Count": 1,
-          "CardName": "Chthonian Nightmare"
+          "CardName": "Grapeshot"
         },
         {
-          "Count": 2,
-          "CardName": "High Noon"
-        },
-        {
-          "Count": 3,
-          "CardName": "Nihil Spellbomb"
-        },
-        {
-          "Count": 3,
-          "CardName": "Obsidian Charmaw"
+          "Count": 4,
+          "CardName": "Orim's Chant"
         },
         {
           "Count": 1,
-          "CardName": "The Legend of Roku"
+          "CardName": "Past in Flames"
+        },
+        {
+          "Count": 4,
+          "CardName": "Prismatic Ending"
+        },
+        {
+          "Count": 1,
+          "CardName": "Surgical Extraction"
+        },
+        {
+          "Count": 1,
+          "CardName": "Untimely Malfunction"
         },
         {
           "Count": 2,
-          "CardName": "Wrath of the Skies"
+          "CardName": "Wear // Tear"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "ttv_kingjulien",
+      "Result": "19th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_ttv_kingjulien",
+      "Mainboard": [
+        {
+          "Count": 4,
+          "CardName": "Abhorrent Oculus"
+        },
+        {
+          "Count": 4,
+          "CardName": "Birthing Ritual"
+        },
+        {
+          "Count": 1,
+          "CardName": "Boseiju, Who Endures"
+        },
+        {
+          "Count": 1,
+          "CardName": "Breeding Pool"
+        },
+        {
+          "Count": 4,
+          "CardName": "Coiling Oracle"
+        },
+        {
+          "Count": 1,
+          "CardName": "Endurance"
+        },
+        {
+          "Count": 4,
+          "CardName": "Flare of Denial"
+        },
+        {
+          "Count": 3,
+          "CardName": "Force of Negation"
+        },
+        {
+          "Count": 1,
+          "CardName": "Grist, the Hunger Tide"
+        },
+        {
+          "Count": 2,
+          "CardName": "Harbinger of the Seas"
+        },
+        {
+          "Count": 1,
+          "CardName": "Hedge Maze"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ice-Fang Coatl"
+        },
+        {
+          "Count": 4,
+          "CardName": "Misty Rainforest"
+        },
+        {
+          "Count": 1,
+          "CardName": "Overgrown Tomb"
+        },
+        {
+          "Count": 2,
+          "CardName": "Polluted Delta"
+        },
+        {
+          "Count": 4,
+          "CardName": "Quantum Riddler"
+        },
+        {
+          "Count": 4,
+          "CardName": "Shardless Agent"
+        },
+        {
+          "Count": 4,
+          "CardName": "Sink into Stupor"
+        },
+        {
+          "Count": 2,
+          "CardName": "Snow-Covered Forest"
+        },
+        {
+          "Count": 1,
+          "CardName": "Snow-Covered Island"
+        },
+        {
+          "Count": 3,
+          "CardName": "Subtlety"
+        },
+        {
+          "Count": 1,
+          "CardName": "Undercity Sewers"
+        },
+        {
+          "Count": 3,
+          "CardName": "Verdant Catacombs"
+        },
+        {
+          "Count": 1,
+          "CardName": "Watery Grave"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 3,
+          "CardName": "Break the Ice"
+        },
+        {
+          "Count": 1,
+          "CardName": "Endurance"
+        },
+        {
+          "Count": 2,
+          "CardName": "Force of Vigor"
+        },
+        {
+          "Count": 1,
+          "CardName": "Grist, the Hunger Tide"
+        },
+        {
+          "Count": 1,
+          "CardName": "Harbinger of the Seas"
+        },
+        {
+          "Count": 1,
+          "CardName": "Illness in the Ranks"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mystical Dispute"
+        },
+        {
+          "Count": 1,
+          "CardName": "Strategic Betrayal"
+        },
+        {
+          "Count": 2,
+          "CardName": "Toxic Deluge"
         }
       ]
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
       "Player": "fazparte",
-      "Result": "24th Place",
+      "Result": "20th Place",
       "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_fazparte",
       "Mainboard": [
         {
@@ -3312,16 +2777,1238 @@
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "makaaaa",
+      "Player": "_EzMud1",
+      "Result": "21st Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck__EzMud1",
+      "Mainboard": [
+        {
+          "Count": 4,
+          "CardName": "Arid Mesa"
+        },
+        {
+          "Count": 1,
+          "CardName": "Celestial Colonnade"
+        },
+        {
+          "Count": 4,
+          "CardName": "Day's Undoing"
+        },
+        {
+          "Count": 1,
+          "CardName": "Elegant Parlor"
+        },
+        {
+          "Count": 4,
+          "CardName": "Flooded Strand"
+        },
+        {
+          "Count": 4,
+          "CardName": "Galvanic Discharge"
+        },
+        {
+          "Count": 1,
+          "CardName": "Geier Reach Sanitarium"
+        },
+        {
+          "Count": 1,
+          "CardName": "Hall of Storm Giants"
+        },
+        {
+          "Count": 2,
+          "CardName": "Hallowed Fountain"
+        },
+        {
+          "Count": 2,
+          "CardName": "Island"
+        },
+        {
+          "Count": 1,
+          "CardName": "Isochron Scepter"
+        },
+        {
+          "Count": 1,
+          "CardName": "Jace, the Mind Sculptor"
+        },
+        {
+          "Count": 1,
+          "CardName": "Meticulous Archive"
+        },
+        {
+          "Count": 1,
+          "CardName": "Monumental Henge"
+        },
+        {
+          "Count": 4,
+          "CardName": "Narset, Parter of Veils"
+        },
+        {
+          "Count": 4,
+          "CardName": "Orim's Chant"
+        },
+        {
+          "Count": 2,
+          "CardName": "Plains"
+        },
+        {
+          "Count": 3,
+          "CardName": "Prismatic Ending"
+        },
+        {
+          "Count": 1,
+          "CardName": "Razorgrass Ambush"
+        },
+        {
+          "Count": 1,
+          "CardName": "Sacred Foundry"
+        },
+        {
+          "Count": 2,
+          "CardName": "Scalding Tarn"
+        },
+        {
+          "Count": 4,
+          "CardName": "Silence"
+        },
+        {
+          "Count": 1,
+          "CardName": "Sink into Stupor"
+        },
+        {
+          "Count": 1,
+          "CardName": "Steam Vents"
+        },
+        {
+          "Count": 1,
+          "CardName": "Teferi, Hero of Dominaria"
+        },
+        {
+          "Count": 4,
+          "CardName": "Teferi, Time Raveler"
+        },
+        {
+          "Count": 1,
+          "CardName": "The Mind Stone"
+        },
+        {
+          "Count": 3,
+          "CardName": "Wrath of the Skies"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 3,
+          "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mystical Dispute"
+        },
+        {
+          "Count": 3,
+          "CardName": "Sanctifier en-Vec"
+        },
+        {
+          "Count": 3,
+          "CardName": "Sanctum Prelate"
+        },
+        {
+          "Count": 1,
+          "CardName": "Supreme Verdict"
+        },
+        {
+          "Count": 1,
+          "CardName": "Wrath of the Skies"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "Pleyboy",
+      "Result": "22nd Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Pleyboy",
+      "Mainboard": [
+        {
+          "Count": 2,
+          "CardName": "Arena of Glory"
+        },
+        {
+          "Count": 4,
+          "CardName": "Arid Mesa"
+        },
+        {
+          "Count": 1,
+          "CardName": "Blood Crypt"
+        },
+        {
+          "Count": 1,
+          "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 4,
+          "CardName": "Flooded Strand"
+        },
+        {
+          "Count": 1,
+          "CardName": "Indatha Triome"
+        },
+        {
+          "Count": 4,
+          "CardName": "Leyline Binding"
+        },
+        {
+          "Count": 4,
+          "CardName": "Leyline of the Guildpact"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lightning Bolt"
+        },
+        {
+          "Count": 1,
+          "CardName": "Lush Portico"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mountain"
+        },
+        {
+          "Count": 2,
+          "CardName": "Pest Control"
+        },
+        {
+          "Count": 3,
+          "CardName": "Phelia, Exuberant Shepherd"
+        },
+        {
+          "Count": 1,
+          "CardName": "Plains"
+        },
+        {
+          "Count": 4,
+          "CardName": "Quantum Riddler"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ragavan, Nimble Pilferer"
+        },
+        {
+          "Count": 4,
+          "CardName": "Scion of Draco"
+        },
+        {
+          "Count": 2,
+          "CardName": "Steam Vents"
+        },
+        {
+          "Count": 3,
+          "CardName": "Stubborn Denial"
+        },
+        {
+          "Count": 1,
+          "CardName": "Temple Garden"
+        },
+        {
+          "Count": 4,
+          "CardName": "Territorial Kavu"
+        },
+        {
+          "Count": 1,
+          "CardName": "Thundering Falls"
+        },
+        {
+          "Count": 4,
+          "CardName": "Wooded Foothills"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 2,
+          "CardName": "Brotherhood's End"
+        },
+        {
+          "Count": 3,
+          "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 1,
+          "CardName": "High Noon"
+        },
+        {
+          "Count": 2,
+          "CardName": "Mystical Dispute"
+        },
+        {
+          "Count": 2,
+          "CardName": "Obsidian Charmaw"
+        },
+        {
+          "Count": 1,
+          "CardName": "Rest in Peace"
+        },
+        {
+          "Count": 2,
+          "CardName": "Teferi, Time Raveler"
+        },
+        {
+          "Count": 2,
+          "CardName": "Wear // Tear"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "cs2376jr",
+      "Result": "23rd Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_cs2376jr",
+      "Mainboard": [
+        {
+          "Count": 4,
+          "CardName": "Atraxa, Grand Unifier"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ephemerate"
+        },
+        {
+          "Count": 3,
+          "CardName": "Faithful Mending"
+        },
+        {
+          "Count": 2,
+          "CardName": "Fallaji Archaeologist"
+        },
+        {
+          "Count": 3,
+          "CardName": "Flooded Strand"
+        },
+        {
+          "Count": 3,
+          "CardName": "Force of Negation"
+        },
+        {
+          "Count": 1,
+          "CardName": "Godless Shrine"
+        },
+        {
+          "Count": 4,
+          "CardName": "Goryo's Vengeance"
+        },
+        {
+          "Count": 2,
+          "CardName": "Griselbrand"
+        },
+        {
+          "Count": 1,
+          "CardName": "Hallowed Fountain"
+        },
+        {
+          "Count": 1,
+          "CardName": "Island"
+        },
+        {
+          "Count": 4,
+          "CardName": "Marsh Flats"
+        },
+        {
+          "Count": 1,
+          "CardName": "Meticulous Archive"
+        },
+        {
+          "Count": 1,
+          "CardName": "Overgrown Tomb"
+        },
+        {
+          "Count": 1,
+          "CardName": "Plains"
+        },
+        {
+          "Count": 4,
+          "CardName": "Polluted Delta"
+        },
+        {
+          "Count": 3,
+          "CardName": "Prismatic Ending"
+        },
+        {
+          "Count": 4,
+          "CardName": "Psychic Frog"
+        },
+        {
+          "Count": 2,
+          "CardName": "Quantum Riddler"
+        },
+        {
+          "Count": 1,
+          "CardName": "Shadowy Backstreet"
+        },
+        {
+          "Count": 4,
+          "CardName": "Solitude"
+        },
+        {
+          "Count": 1,
+          "CardName": "Swamp"
+        },
+        {
+          "Count": 4,
+          "CardName": "Thoughtseize"
+        },
+        {
+          "Count": 1,
+          "CardName": "Undercity Sewers"
+        },
+        {
+          "Count": 1,
+          "CardName": "Watery Grave"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 1,
+          "CardName": "Celestial Purge"
+        },
+        {
+          "Count": 4,
+          "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 2,
+          "CardName": "Mystical Dispute"
+        },
+        {
+          "Count": 1,
+          "CardName": "Nihil Spellbomb"
+        },
+        {
+          "Count": 2,
+          "CardName": "Quantum Riddler"
+        },
+        {
+          "Count": 1,
+          "CardName": "Spell Snare"
+        },
+        {
+          "Count": 1,
+          "CardName": "Teferi, Time Raveler"
+        },
+        {
+          "Count": 3,
+          "CardName": "Wrath of the Skies"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "DJK3V1N",
+      "Result": "24th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_DJK3V1N",
+      "Mainboard": [
+        {
+          "Count": 1,
+          "CardName": "Abstergo Entertainment"
+        },
+        {
+          "Count": 1,
+          "CardName": "All Is Dust"
+        },
+        {
+          "Count": 4,
+          "CardName": "Chalice of the Void"
+        },
+        {
+          "Count": 4,
+          "CardName": "Devourer of Destiny"
+        },
+        {
+          "Count": 2,
+          "CardName": "Dismember"
+        },
+        {
+          "Count": 4,
+          "CardName": "Eldrazi Temple"
+        },
+        {
+          "Count": 4,
+          "CardName": "Expedition Map"
+        },
+        {
+          "Count": 3,
+          "CardName": "Glaring Fleshraker"
+        },
+        {
+          "Count": 4,
+          "CardName": "Karn, the Great Creator"
+        },
+        {
+          "Count": 4,
+          "CardName": "Kozilek's Command"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mind Stone"
+        },
+        {
+          "Count": 1,
+          "CardName": "Swamp"
+        },
+        {
+          "Count": 2,
+          "CardName": "Thought-Knot Seer"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ugin's Labyrinth"
+        },
+        {
+          "Count": 4,
+          "CardName": "Ugin, Eye of the Storms"
+        },
+        {
+          "Count": 4,
+          "CardName": "Urza's Mine"
+        },
+        {
+          "Count": 4,
+          "CardName": "Urza's Power Plant"
+        },
+        {
+          "Count": 4,
+          "CardName": "Urza's Tower"
+        },
+        {
+          "Count": 2,
+          "CardName": "Warping Wail"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 1,
+          "CardName": "Cityscape Leveler"
+        },
+        {
+          "Count": 2,
+          "CardName": "Disruptor Flute"
+        },
+        {
+          "Count": 1,
+          "CardName": "Ensnaring Bridge"
+        },
+        {
+          "Count": 1,
+          "CardName": "Extinguisher Battleship"
+        },
+        {
+          "Count": 1,
+          "CardName": "Grafdigger's Cage"
+        },
+        {
+          "Count": 2,
+          "CardName": "Karn, Argent Defender"
+        },
+        {
+          "Count": 1,
+          "CardName": "Liquimetal Coating"
+        },
+        {
+          "Count": 1,
+          "CardName": "The Filigree Sylex"
+        },
+        {
+          "Count": 1,
+          "CardName": "The Stone Brain"
+        },
+        {
+          "Count": 1,
+          "CardName": "Tormod's Crypt"
+        },
+        {
+          "Count": 1,
+          "CardName": "Torpor Orb"
+        },
+        {
+          "Count": 1,
+          "CardName": "Trinisphere"
+        },
+        {
+          "Count": 1,
+          "CardName": "Walking Ballista"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "Danielpena397",
       "Result": "25th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_makaaaa",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Danielpena397",
+      "Mainboard": [
+        {
+          "Count": 3,
+          "CardName": "Arid Mesa"
+        },
+        {
+          "Count": 3,
+          "CardName": "Bloodstained Mire"
+        },
+        {
+          "Count": 4,
+          "CardName": "Cori-Steel Cutter"
+        },
+        {
+          "Count": 4,
+          "CardName": "Dragon's Rage Channeler"
+        },
+        {
+          "Count": 3,
+          "CardName": "Expressive Iteration"
+        },
+        {
+          "Count": 2,
+          "CardName": "Fiery Islet"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lava Dart"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lightning Bolt"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mishra's Bauble"
+        },
+        {
+          "Count": 4,
+          "CardName": "Monastery Swiftspear"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mountain"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mutagenic Growth"
+        },
+        {
+          "Count": 4,
+          "CardName": "Preordain"
+        },
+        {
+          "Count": 3,
+          "CardName": "Scalding Tarn"
+        },
+        {
+          "Count": 4,
+          "CardName": "Slickshot Show-Off"
+        },
+        {
+          "Count": 3,
+          "CardName": "Steam Vents"
+        },
+        {
+          "Count": 1,
+          "CardName": "Thundering Falls"
+        },
+        {
+          "Count": 3,
+          "CardName": "Violent Urge"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 3,
+          "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 2,
+          "CardName": "Into the Flood Maw"
+        },
+        {
+          "Count": 1,
+          "CardName": "Meltdown"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mystical Dispute"
+        },
+        {
+          "Count": 2,
+          "CardName": "Spell Pierce"
+        },
+        {
+          "Count": 2,
+          "CardName": "Tormod's Crypt"
+        },
+        {
+          "Count": 4,
+          "CardName": "Unholy Heat"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "marcofabrizi",
+      "Result": "26th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_marcofabrizi",
+      "Mainboard": [
+        {
+          "Count": 3,
+          "CardName": "Bloodstained Mire"
+        },
+        {
+          "Count": 1,
+          "CardName": "Cling to Dust"
+        },
+        {
+          "Count": 2,
+          "CardName": "Counterspell"
+        },
+        {
+          "Count": 1,
+          "CardName": "Drown in the Loch"
+        },
+        {
+          "Count": 4,
+          "CardName": "Fatal Push"
+        },
+        {
+          "Count": 4,
+          "CardName": "Force of Negation"
+        },
+        {
+          "Count": 2,
+          "CardName": "Harbinger of the Seas"
+        },
+        {
+          "Count": 2,
+          "CardName": "Island"
+        },
+        {
+          "Count": 1,
+          "CardName": "Kaito, Bane of Nightmares"
+        },
+        {
+          "Count": 1,
+          "CardName": "Misty Rainforest"
+        },
+        {
+          "Count": 1,
+          "CardName": "Murktide Regent"
+        },
+        {
+          "Count": 2,
+          "CardName": "Orcish Bowmasters"
+        },
+        {
+          "Count": 1,
+          "CardName": "Otawara, Soaring City"
+        },
+        {
+          "Count": 4,
+          "CardName": "Polluted Delta"
+        },
+        {
+          "Count": 4,
+          "CardName": "Psychic Frog"
+        },
+        {
+          "Count": 4,
+          "CardName": "Quantum Riddler"
+        },
+        {
+          "Count": 1,
+          "CardName": "Sheoldred's Edict"
+        },
+        {
+          "Count": 2,
+          "CardName": "Sink into Stupor"
+        },
+        {
+          "Count": 2,
+          "CardName": "Spell Snare"
+        },
+        {
+          "Count": 3,
+          "CardName": "Subtlety"
+        },
+        {
+          "Count": 1,
+          "CardName": "Swamp"
+        },
+        {
+          "Count": 2,
+          "CardName": "Tamiyo, Inquisitive Student"
+        },
+        {
+          "Count": 1,
+          "CardName": "Theorist's Sanctum"
+        },
+        {
+          "Count": 4,
+          "CardName": "Thoughtseize"
+        },
+        {
+          "Count": 2,
+          "CardName": "Undercity Sewers"
+        },
+        {
+          "Count": 1,
+          "CardName": "Verdant Catacombs"
+        },
+        {
+          "Count": 4,
+          "CardName": "Watery Grave"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 3,
+          "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 2,
+          "CardName": "Engineered Explosives"
+        },
+        {
+          "Count": 1,
+          "CardName": "Harbinger of the Seas"
+        },
+        {
+          "Count": 4,
+          "CardName": "Leyline of the Void"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mystical Dispute"
+        },
+        {
+          "Count": 2,
+          "CardName": "Toxic Deluge"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "Matts",
+      "Result": "27th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Matts",
+      "Mainboard": [
+        {
+          "Count": 4,
+          "CardName": "Anthropological Mission"
+        },
+        {
+          "Count": 2,
+          "CardName": "Boomerang Basics"
+        },
+        {
+          "Count": 4,
+          "CardName": "Cori-Steel Cutter"
+        },
+        {
+          "Count": 3,
+          "CardName": "Emry, Lurker of the Loch"
+        },
+        {
+          "Count": 4,
+          "CardName": "Fiery Islet"
+        },
+        {
+          "Count": 3,
+          "CardName": "Galvanic Blast"
+        },
+        {
+          "Count": 1,
+          "CardName": "Island"
+        },
+        {
+          "Count": 3,
+          "CardName": "Metallic Rebuke"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mishra's Bauble"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mox Amber"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mox Opal"
+        },
+        {
+          "Count": 3,
+          "CardName": "Preordain"
+        },
+        {
+          "Count": 4,
+          "CardName": "Repeal"
+        },
+        {
+          "Count": 2,
+          "CardName": "Shivan Reef"
+        },
+        {
+          "Count": 2,
+          "CardName": "Sink into Stupor"
+        },
+        {
+          "Count": 4,
+          "CardName": "Spirebluff Canal"
+        },
+        {
+          "Count": 1,
+          "CardName": "Steam Vents"
+        },
+        {
+          "Count": 4,
+          "CardName": "Tamiyo, Inquisitive Student"
+        },
+        {
+          "Count": 1,
+          "CardName": "Tormod's Crypt"
+        },
+        {
+          "Count": 4,
+          "CardName": "Urza's Saga"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 4,
+          "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 2,
+          "CardName": "Force of Negation"
+        },
+        {
+          "Count": 1,
+          "CardName": "Galvanic Blast"
+        },
+        {
+          "Count": 1,
+          "CardName": "Grafdigger's Cage"
+        },
+        {
+          "Count": 2,
+          "CardName": "Harbinger of the Seas"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mystical Dispute"
+        },
+        {
+          "Count": 1,
+          "CardName": "Pithing Needle"
+        },
+        {
+          "Count": 2,
+          "CardName": "Pyroclasm"
+        },
+        {
+          "Count": 1,
+          "CardName": "Soul-Guide Lantern"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "photolytic",
+      "Result": "28th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_photolytic",
+      "Mainboard": [
+        {
+          "Count": 3,
+          "CardName": "Claws of Gix"
+        },
+        {
+          "Count": 2,
+          "CardName": "Emry, Lurker of the Loch"
+        },
+        {
+          "Count": 4,
+          "CardName": "Engineered Explosives"
+        },
+        {
+          "Count": 3,
+          "CardName": "Fiery Islet"
+        },
+        {
+          "Count": 1,
+          "CardName": "Island"
+        },
+        {
+          "Count": 4,
+          "CardName": "Kappa Cannoneer"
+        },
+        {
+          "Count": 2,
+          "CardName": "Metallic Rebuke"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mishra's Bauble"
+        },
+        {
+          "Count": 4,
+          "CardName": "Mox Opal"
+        },
+        {
+          "Count": 4,
+          "CardName": "Pinnacle Emissary"
+        },
+        {
+          "Count": 1,
+          "CardName": "Pithing Needle"
+        },
+        {
+          "Count": 2,
+          "CardName": "Preordain"
+        },
+        {
+          "Count": 1,
+          "CardName": "Salvage Titan"
+        },
+        {
+          "Count": 1,
+          "CardName": "Shadowspear"
+        },
+        {
+          "Count": 3,
+          "CardName": "Shivan Reef"
+        },
+        {
+          "Count": 1,
+          "CardName": "Sink into Stupor"
+        },
+        {
+          "Count": 1,
+          "CardName": "Skateboard"
+        },
+        {
+          "Count": 4,
+          "CardName": "Spirebluff Canal"
+        },
+        {
+          "Count": 1,
+          "CardName": "Steam Vents"
+        },
+        {
+          "Count": 4,
+          "CardName": "Tormod's Crypt"
+        },
+        {
+          "Count": 4,
+          "CardName": "Urza's Saga"
+        },
+        {
+          "Count": 4,
+          "CardName": "Weapons Manufacturing"
+        },
+        {
+          "Count": 2,
+          "CardName": "Welding Jar"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 2,
+          "CardName": "Blood Moon"
+        },
+        {
+          "Count": 2,
+          "CardName": "Consign to Memory"
+        },
+        {
+          "Count": 2,
+          "CardName": "Damping Sphere"
+        },
+        {
+          "Count": 1,
+          "CardName": "Disruptor Flute"
+        },
+        {
+          "Count": 2,
+          "CardName": "Galvanic Blast"
+        },
+        {
+          "Count": 1,
+          "CardName": "Grafdigger's Cage"
+        },
+        {
+          "Count": 1,
+          "CardName": "Metallic Rebuke"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mystical Dispute"
+        },
+        {
+          "Count": 1,
+          "CardName": "Swan Song"
+        },
+        {
+          "Count": 2,
+          "CardName": "Whipflare"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "musasabi",
+      "Result": "29th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_musasabi",
+      "Mainboard": [
+        {
+          "Count": 1,
+          "CardName": "Arboreal Grazer"
+        },
+        {
+          "Count": 1,
+          "CardName": "Arid Mesa"
+        },
+        {
+          "Count": 2,
+          "CardName": "Boseiju, Who Endures"
+        },
+        {
+          "Count": 4,
+          "CardName": "Commercial District"
+        },
+        {
+          "Count": 1,
+          "CardName": "Dryad Arbor"
+        },
+        {
+          "Count": 1,
+          "CardName": "Dryad of the Ilysian Grove"
+        },
+        {
+          "Count": 4,
+          "CardName": "Farseek"
+        },
+        {
+          "Count": 2,
+          "CardName": "Forest"
+        },
+        {
+          "Count": 3,
+          "CardName": "Genesis Device"
+        },
+        {
+          "Count": 4,
+          "CardName": "Green Sun's Zenith"
+        },
+        {
+          "Count": 4,
+          "CardName": "Hexhaven Invigorator"
+        },
+        {
+          "Count": 1,
+          "CardName": "Icetill Explorer"
+        },
+        {
+          "Count": 4,
+          "CardName": "Lightning Bolt"
+        },
+        {
+          "Count": 3,
+          "CardName": "Mine Collapse"
+        },
+        {
+          "Count": 2,
+          "CardName": "Mountain"
+        },
+        {
+          "Count": 1,
+          "CardName": "Roiling Canopy"
+        },
+        {
+          "Count": 1,
+          "CardName": "Sakura-Tribe Elder"
+        },
+        {
+          "Count": 2,
+          "CardName": "Sheltered Thicket"
+        },
+        {
+          "Count": 4,
+          "CardName": "Stomping Ground"
+        },
+        {
+          "Count": 3,
+          "CardName": "Valakut, the Molten Pinnacle"
+        },
+        {
+          "Count": 1,
+          "CardName": "Vibrance"
+        },
+        {
+          "Count": 2,
+          "CardName": "Windswept Heath"
+        },
+        {
+          "Count": 4,
+          "CardName": "Wooded Foothills"
+        },
+        {
+          "Count": 4,
+          "CardName": "Wrenn and Six"
+        },
+        {
+          "Count": 1,
+          "CardName": "Yavimaya, Cradle of Growth"
+        }
+      ],
+      "Sideboard": [
+        {
+          "Count": 1,
+          "CardName": "Collector Ouphe"
+        },
+        {
+          "Count": 4,
+          "CardName": "Damping Sphere"
+        },
+        {
+          "Count": 1,
+          "CardName": "Endurance"
+        },
+        {
+          "Count": 1,
+          "CardName": "Guerrilla Gorilla"
+        },
+        {
+          "Count": 2,
+          "CardName": "Pyroclasm"
+        },
+        {
+          "Count": 2,
+          "CardName": "Soulless Jailer"
+        },
+        {
+          "Count": 2,
+          "CardName": "Test of Courage"
+        },
+        {
+          "Count": 2,
+          "CardName": "Vexing Bauble"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-17T14:00:00+00:00",
+      "Player": "ChuChuMTFKR",
+      "Result": "30th Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_ChuChuMTFKR",
       "Mainboard": [
         {
           "Count": 4,
           "CardName": "Ajani, Nacatl Pariah"
         },
         {
-          "Count": 3,
+          "Count": 2,
           "CardName": "Arena of Glory"
         },
         {
@@ -3390,6 +4077,10 @@
         },
         {
           "Count": 1,
+          "CardName": "Static Prison"
+        },
+        {
+          "Count": 1,
           "CardName": "Thraben Charm"
         },
         {
@@ -3399,7 +4090,7 @@
       ],
       "Sideboard": [
         {
-          "Count": 2,
+          "Count": 1,
           "CardName": "Blood Moon"
         },
         {
@@ -3408,31 +4099,23 @@
         },
         {
           "Count": 2,
-          "CardName": "High Noon"
-        },
-        {
-          "Count": 2,
-          "CardName": "Obsidian Charmaw"
-        },
-        {
-          "Count": 1,
-          "CardName": "Orim's Chant"
-        },
-        {
-          "Count": 1,
-          "CardName": "Rest in Peace"
+          "CardName": "Prismatic Ending"
         },
         {
           "Count": 2,
           "CardName": "Sanctifier en-Vec"
         },
         {
-          "Count": 1,
-          "CardName": "The Legend of Roku"
+          "Count": 2,
+          "CardName": "Surgical Extraction"
         },
         {
           "Count": 1,
           "CardName": "Wear // Tear"
+        },
+        {
+          "Count": 4,
+          "CardName": "White Orchid Phantom"
         },
         {
           "Count": 2,
@@ -3442,134 +4125,150 @@
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "JhonnySeJugar",
-      "Result": "26th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_JhonnySeJugar",
+      "Player": "mami",
+      "Result": "31st Place",
+      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_mami",
       "Mainboard": [
         {
-          "Count": 2,
-          "CardName": "Arcbound Ravager"
-        },
-        {
-          "Count": 3,
-          "CardName": "Claws of Gix"
-        },
-        {
-          "Count": 3,
-          "CardName": "Emry, Lurker of the Loch"
+          "Count": 4,
+          "CardName": "Ajani, Nacatl Pariah"
         },
         {
           "Count": 4,
-          "CardName": "Engineered Explosives"
-        },
-        {
-          "Count": 3,
-          "CardName": "Fiery Islet"
-        },
-        {
-          "Count": 2,
-          "CardName": "Island"
-        },
-        {
-          "Count": 4,
-          "CardName": "Kappa Cannoneer"
-        },
-        {
-          "Count": 3,
-          "CardName": "Metallic Rebuke"
-        },
-        {
-          "Count": 4,
-          "CardName": "Mishra's Bauble"
-        },
-        {
-          "Count": 4,
-          "CardName": "Mox Opal"
-        },
-        {
-          "Count": 4,
-          "CardName": "Pinnacle Emissary"
+          "CardName": "Arid Mesa"
         },
         {
           "Count": 1,
-          "CardName": "Pithing Needle"
+          "CardName": "Bitter Triumph"
         },
         {
           "Count": 1,
-          "CardName": "Shadowspear"
+          "CardName": "Blood Crypt"
         },
         {
-          "Count": 2,
-          "CardName": "Shivan Reef"
-        },
-        {
-          "Count": 2,
-          "CardName": "Sink into Stupor"
+          "Count": 4,
+          "CardName": "Bloodstained Mire"
         },
         {
           "Count": 1,
-          "CardName": "Skateboard"
+          "CardName": "Dalkovan Encampment"
+        },
+        {
+          "Count": 1,
+          "CardName": "Elegant Parlor"
+        },
+        {
+          "Count": 2,
+          "CardName": "Fatal Push"
         },
         {
           "Count": 3,
-          "CardName": "Spirebluff Canal"
+          "CardName": "Goblin Bombardment"
+        },
+        {
+          "Count": 1,
+          "CardName": "Godless Shrine"
+        },
+        {
+          "Count": 4,
+          "CardName": "Guide of Souls"
+        },
+        {
+          "Count": 1,
+          "CardName": "Inquisition of Kozilek"
+        },
+        {
+          "Count": 4,
+          "CardName": "Marsh Flats"
+        },
+        {
+          "Count": 1,
+          "CardName": "Mountain"
         },
         {
           "Count": 2,
-          "CardName": "Steam Vents"
+          "CardName": "Ob Nixilis, the Adversary"
         },
         {
           "Count": 4,
-          "CardName": "Tormod's Crypt"
+          "CardName": "Ocelot Pride"
+        },
+        {
+          "Count": 2,
+          "CardName": "Orcish Bowmasters"
+        },
+        {
+          "Count": 2,
+          "CardName": "Plains"
+        },
+        {
+          "Count": 3,
+          "CardName": "Prismatic Ending"
+        },
+        {
+          "Count": 3,
+          "CardName": "Ragavan, Nimble Pilferer"
+        },
+        {
+          "Count": 2,
+          "CardName": "Sacred Foundry"
         },
         {
           "Count": 4,
-          "CardName": "Urza's Saga"
+          "CardName": "Seasoned Pyromancer"
+        },
+        {
+          "Count": 1,
+          "CardName": "Shadowy Backstreet"
+        },
+        {
+          "Count": 1,
+          "CardName": "Swamp"
         },
         {
           "Count": 4,
-          "CardName": "Weapons Manufacturing"
+          "CardName": "Thoughtseize"
         }
       ],
       "Sideboard": [
+        {
+          "Count": 1,
+          "CardName": "Bitter Triumph"
+        },
         {
           "Count": 2,
           "CardName": "Blood Moon"
         },
         {
-          "Count": 3,
-          "CardName": "Consign to Memory"
+          "Count": 1,
+          "CardName": "Chthonian Nightmare"
         },
         {
           "Count": 2,
-          "CardName": "Damping Sphere"
-        },
-        {
-          "Count": 2,
-          "CardName": "Force of Negation"
+          "CardName": "High Noon"
         },
         {
           "Count": 3,
-          "CardName": "Galvanic Blast"
+          "CardName": "Nihil Spellbomb"
+        },
+        {
+          "Count": 3,
+          "CardName": "Obsidian Charmaw"
         },
         {
           "Count": 1,
-          "CardName": "Harbinger of the Seas"
+          "CardName": "The Legend of Roku"
         },
         {
-          "Count": 1,
-          "CardName": "Vexing Bauble"
-        },
-        {
-          "Count": 1,
-          "CardName": "Whipflare"
+          "Count": 2,
+          "CardName": "Wrath of the Skies"
         }
       ]
     },
     {
       "Date": "2026-12-17T14:00:00+00:00",
       "Player": "yunyu1234",
-      "Result": "27th Place",
+      "Result": "32nd Place",
       "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_yunyu1234",
       "Mainboard": [
         {
@@ -3727,704 +4426,6 @@
           "CardName": "Wrath of the Skies"
         }
       ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "Odin2015",
-      "Result": "28th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Odin2015",
-      "Mainboard": [
-        {
-          "Count": 1,
-          "CardName": "Abstergo Entertainment"
-        },
-        {
-          "Count": 1,
-          "CardName": "Breaker of Creation"
-        },
-        {
-          "Count": 3,
-          "CardName": "Chalice of the Void"
-        },
-        {
-          "Count": 3,
-          "CardName": "Devourer of Destiny"
-        },
-        {
-          "Count": 2,
-          "CardName": "Dismember"
-        },
-        {
-          "Count": 4,
-          "CardName": "Eldrazi Temple"
-        },
-        {
-          "Count": 1,
-          "CardName": "Emrakul, the Promised End"
-        },
-        {
-          "Count": 4,
-          "CardName": "Expedition Map"
-        },
-        {
-          "Count": 3,
-          "CardName": "Glaring Fleshraker"
-        },
-        {
-          "Count": 4,
-          "CardName": "Karn, the Great Creator"
-        },
-        {
-          "Count": 4,
-          "CardName": "Kozilek's Command"
-        },
-        {
-          "Count": 4,
-          "CardName": "Mind Stone"
-        },
-        {
-          "Count": 1,
-          "CardName": "Swamp"
-        },
-        {
-          "Count": 2,
-          "CardName": "Thought-Knot Seer"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ugin's Labyrinth"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ugin, Eye of the Storms"
-        },
-        {
-          "Count": 1,
-          "CardName": "Ulamog, the Ceaseless Hunger"
-        },
-        {
-          "Count": 4,
-          "CardName": "Urza's Mine"
-        },
-        {
-          "Count": 4,
-          "CardName": "Urza's Power Plant"
-        },
-        {
-          "Count": 4,
-          "CardName": "Urza's Tower"
-        },
-        {
-          "Count": 2,
-          "CardName": "Warping Wail"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 1,
-          "CardName": "Cityscape Leveler"
-        },
-        {
-          "Count": 1,
-          "CardName": "Disruptor Flute"
-        },
-        {
-          "Count": 1,
-          "CardName": "Ensnaring Bridge"
-        },
-        {
-          "Count": 1,
-          "CardName": "Extinguisher Battleship"
-        },
-        {
-          "Count": 1,
-          "CardName": "Grafdigger's Cage"
-        },
-        {
-          "Count": 2,
-          "CardName": "Karn, Argent Defender"
-        },
-        {
-          "Count": 1,
-          "CardName": "Liquimetal Coating"
-        },
-        {
-          "Count": 1,
-          "CardName": "The Filigree Sylex"
-        },
-        {
-          "Count": 1,
-          "CardName": "The Stone Brain"
-        },
-        {
-          "Count": 1,
-          "CardName": "Tormod's Crypt"
-        },
-        {
-          "Count": 2,
-          "CardName": "Torpor Orb"
-        },
-        {
-          "Count": 1,
-          "CardName": "Trinisphere"
-        },
-        {
-          "Count": 1,
-          "CardName": "Walking Ballista"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "ttv_kingjulien",
-      "Result": "29th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_ttv_kingjulien",
-      "Mainboard": [
-        {
-          "Count": 4,
-          "CardName": "Abhorrent Oculus"
-        },
-        {
-          "Count": 4,
-          "CardName": "Birthing Ritual"
-        },
-        {
-          "Count": 1,
-          "CardName": "Boseiju, Who Endures"
-        },
-        {
-          "Count": 1,
-          "CardName": "Breeding Pool"
-        },
-        {
-          "Count": 4,
-          "CardName": "Coiling Oracle"
-        },
-        {
-          "Count": 1,
-          "CardName": "Endurance"
-        },
-        {
-          "Count": 4,
-          "CardName": "Flare of Denial"
-        },
-        {
-          "Count": 3,
-          "CardName": "Force of Negation"
-        },
-        {
-          "Count": 1,
-          "CardName": "Grist, the Hunger Tide"
-        },
-        {
-          "Count": 2,
-          "CardName": "Harbinger of the Seas"
-        },
-        {
-          "Count": 1,
-          "CardName": "Hedge Maze"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ice-Fang Coatl"
-        },
-        {
-          "Count": 4,
-          "CardName": "Misty Rainforest"
-        },
-        {
-          "Count": 1,
-          "CardName": "Overgrown Tomb"
-        },
-        {
-          "Count": 2,
-          "CardName": "Polluted Delta"
-        },
-        {
-          "Count": 4,
-          "CardName": "Quantum Riddler"
-        },
-        {
-          "Count": 4,
-          "CardName": "Shardless Agent"
-        },
-        {
-          "Count": 4,
-          "CardName": "Sink into Stupor"
-        },
-        {
-          "Count": 2,
-          "CardName": "Snow-Covered Forest"
-        },
-        {
-          "Count": 1,
-          "CardName": "Snow-Covered Island"
-        },
-        {
-          "Count": 3,
-          "CardName": "Subtlety"
-        },
-        {
-          "Count": 1,
-          "CardName": "Undercity Sewers"
-        },
-        {
-          "Count": 3,
-          "CardName": "Verdant Catacombs"
-        },
-        {
-          "Count": 1,
-          "CardName": "Watery Grave"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 3,
-          "CardName": "Break the Ice"
-        },
-        {
-          "Count": 1,
-          "CardName": "Endurance"
-        },
-        {
-          "Count": 2,
-          "CardName": "Force of Vigor"
-        },
-        {
-          "Count": 1,
-          "CardName": "Grist, the Hunger Tide"
-        },
-        {
-          "Count": 1,
-          "CardName": "Harbinger of the Seas"
-        },
-        {
-          "Count": 1,
-          "CardName": "Illness in the Ranks"
-        },
-        {
-          "Count": 3,
-          "CardName": "Mystical Dispute"
-        },
-        {
-          "Count": 1,
-          "CardName": "Strategic Betrayal"
-        },
-        {
-          "Count": 2,
-          "CardName": "Toxic Deluge"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "cs2376jr",
-      "Result": "30th Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_cs2376jr",
-      "Mainboard": [
-        {
-          "Count": 4,
-          "CardName": "Atraxa, Grand Unifier"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ephemerate"
-        },
-        {
-          "Count": 3,
-          "CardName": "Faithful Mending"
-        },
-        {
-          "Count": 2,
-          "CardName": "Fallaji Archaeologist"
-        },
-        {
-          "Count": 3,
-          "CardName": "Flooded Strand"
-        },
-        {
-          "Count": 3,
-          "CardName": "Force of Negation"
-        },
-        {
-          "Count": 1,
-          "CardName": "Godless Shrine"
-        },
-        {
-          "Count": 4,
-          "CardName": "Goryo's Vengeance"
-        },
-        {
-          "Count": 2,
-          "CardName": "Griselbrand"
-        },
-        {
-          "Count": 1,
-          "CardName": "Hallowed Fountain"
-        },
-        {
-          "Count": 1,
-          "CardName": "Island"
-        },
-        {
-          "Count": 4,
-          "CardName": "Marsh Flats"
-        },
-        {
-          "Count": 1,
-          "CardName": "Meticulous Archive"
-        },
-        {
-          "Count": 1,
-          "CardName": "Overgrown Tomb"
-        },
-        {
-          "Count": 1,
-          "CardName": "Plains"
-        },
-        {
-          "Count": 4,
-          "CardName": "Polluted Delta"
-        },
-        {
-          "Count": 3,
-          "CardName": "Prismatic Ending"
-        },
-        {
-          "Count": 4,
-          "CardName": "Psychic Frog"
-        },
-        {
-          "Count": 2,
-          "CardName": "Quantum Riddler"
-        },
-        {
-          "Count": 1,
-          "CardName": "Shadowy Backstreet"
-        },
-        {
-          "Count": 4,
-          "CardName": "Solitude"
-        },
-        {
-          "Count": 1,
-          "CardName": "Swamp"
-        },
-        {
-          "Count": 4,
-          "CardName": "Thoughtseize"
-        },
-        {
-          "Count": 1,
-          "CardName": "Undercity Sewers"
-        },
-        {
-          "Count": 1,
-          "CardName": "Watery Grave"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 1,
-          "CardName": "Celestial Purge"
-        },
-        {
-          "Count": 4,
-          "CardName": "Consign to Memory"
-        },
-        {
-          "Count": 2,
-          "CardName": "Mystical Dispute"
-        },
-        {
-          "Count": 1,
-          "CardName": "Nihil Spellbomb"
-        },
-        {
-          "Count": 2,
-          "CardName": "Quantum Riddler"
-        },
-        {
-          "Count": 1,
-          "CardName": "Spell Snare"
-        },
-        {
-          "Count": 1,
-          "CardName": "Teferi, Time Raveler"
-        },
-        {
-          "Count": 3,
-          "CardName": "Wrath of the Skies"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "photolytic",
-      "Result": "31st Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_photolytic",
-      "Mainboard": [
-        {
-          "Count": 3,
-          "CardName": "Claws of Gix"
-        },
-        {
-          "Count": 2,
-          "CardName": "Emry, Lurker of the Loch"
-        },
-        {
-          "Count": 4,
-          "CardName": "Engineered Explosives"
-        },
-        {
-          "Count": 3,
-          "CardName": "Fiery Islet"
-        },
-        {
-          "Count": 1,
-          "CardName": "Island"
-        },
-        {
-          "Count": 4,
-          "CardName": "Kappa Cannoneer"
-        },
-        {
-          "Count": 2,
-          "CardName": "Metallic Rebuke"
-        },
-        {
-          "Count": 4,
-          "CardName": "Mishra's Bauble"
-        },
-        {
-          "Count": 4,
-          "CardName": "Mox Opal"
-        },
-        {
-          "Count": 4,
-          "CardName": "Pinnacle Emissary"
-        },
-        {
-          "Count": 1,
-          "CardName": "Pithing Needle"
-        },
-        {
-          "Count": 2,
-          "CardName": "Preordain"
-        },
-        {
-          "Count": 1,
-          "CardName": "Salvage Titan"
-        },
-        {
-          "Count": 1,
-          "CardName": "Shadowspear"
-        },
-        {
-          "Count": 3,
-          "CardName": "Shivan Reef"
-        },
-        {
-          "Count": 1,
-          "CardName": "Sink into Stupor"
-        },
-        {
-          "Count": 1,
-          "CardName": "Skateboard"
-        },
-        {
-          "Count": 4,
-          "CardName": "Spirebluff Canal"
-        },
-        {
-          "Count": 1,
-          "CardName": "Steam Vents"
-        },
-        {
-          "Count": 4,
-          "CardName": "Tormod's Crypt"
-        },
-        {
-          "Count": 4,
-          "CardName": "Urza's Saga"
-        },
-        {
-          "Count": 4,
-          "CardName": "Weapons Manufacturing"
-        },
-        {
-          "Count": 2,
-          "CardName": "Welding Jar"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 2,
-          "CardName": "Blood Moon"
-        },
-        {
-          "Count": 2,
-          "CardName": "Consign to Memory"
-        },
-        {
-          "Count": 2,
-          "CardName": "Damping Sphere"
-        },
-        {
-          "Count": 1,
-          "CardName": "Disruptor Flute"
-        },
-        {
-          "Count": 2,
-          "CardName": "Galvanic Blast"
-        },
-        {
-          "Count": 1,
-          "CardName": "Grafdigger's Cage"
-        },
-        {
-          "Count": 1,
-          "CardName": "Metallic Rebuke"
-        },
-        {
-          "Count": 1,
-          "CardName": "Mystical Dispute"
-        },
-        {
-          "Count": 1,
-          "CardName": "Swan Song"
-        },
-        {
-          "Count": 2,
-          "CardName": "Whipflare"
-        }
-      ]
-    },
-    {
-      "Date": "2026-12-17T14:00:00+00:00",
-      "Player": "Haaland",
-      "Result": "32nd Place",
-      "AnchorUri": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629#deck_Haaland",
-      "Mainboard": [
-        {
-          "Count": 3,
-          "CardName": "Arid Mesa"
-        },
-        {
-          "Count": 1,
-          "CardName": "Artist's Talent"
-        },
-        {
-          "Count": 1,
-          "CardName": "Blood Crypt"
-        },
-        {
-          "Count": 3,
-          "CardName": "Bloodstained Mire"
-        },
-        {
-          "Count": 4,
-          "CardName": "Desperate Ritual"
-        },
-        {
-          "Count": 1,
-          "CardName": "Elegant Parlor"
-        },
-        {
-          "Count": 4,
-          "CardName": "Hex Magic"
-        },
-        {
-          "Count": 4,
-          "CardName": "Manamorphose"
-        },
-        {
-          "Count": 3,
-          "CardName": "Mountain"
-        },
-        {
-          "Count": 3,
-          "CardName": "Past in Flames"
-        },
-        {
-          "Count": 4,
-          "CardName": "Pyretic Ritual"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ral, Monsoon Mage"
-        },
-        {
-          "Count": 1,
-          "CardName": "Raucous Theater"
-        },
-        {
-          "Count": 4,
-          "CardName": "Reckless Impulse"
-        },
-        {
-          "Count": 4,
-          "CardName": "Ruby Medallion"
-        },
-        {
-          "Count": 1,
-          "CardName": "Sacred Foundry"
-        },
-        {
-          "Count": 2,
-          "CardName": "Scalding Tarn"
-        },
-        {
-          "Count": 2,
-          "CardName": "Twinned Vision"
-        },
-        {
-          "Count": 2,
-          "CardName": "Valakut Awakening"
-        },
-        {
-          "Count": 2,
-          "CardName": "Wish"
-        },
-        {
-          "Count": 3,
-          "CardName": "Wooded Foothills"
-        },
-        {
-          "Count": 4,
-          "CardName": "Wrenn's Resolve"
-        }
-      ],
-      "Sideboard": [
-        {
-          "Count": 1,
-          "CardName": "Brotherhood's End"
-        },
-        {
-          "Count": 1,
-          "CardName": "Empty the Warrens"
-        },
-        {
-          "Count": 1,
-          "CardName": "Grapeshot"
-        },
-        {
-          "Count": 1,
-          "CardName": "Past in Flames"
-        },
-        {
-          "Count": 4,
-          "CardName": "Prismatic Ending"
-        },
-        {
-          "Count": 4,
-          "CardName": "Thoughtseize"
-        },
-        {
-          "Count": 3,
-          "CardName": "Wear // Tear"
-        }
-      ]
     }
   ],
   "Rounds": [
@@ -4479,5 +4480,358 @@
       ]
     }
   ],
-  "Standings": []
+  "Standings": [
+    {
+      "Rank": 1,
+      "Player": "Odin2015",
+      "Points": 15,
+      "Wins": 5,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.63889,
+      "GWP": 0.71429,
+      "OGWP": 0.56159
+    },
+    {
+      "Rank": 2,
+      "Player": "JPA93",
+      "Points": 15,
+      "Wins": 5,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.63889,
+      "GWP": 0.6875,
+      "OGWP": 0.56165
+    },
+    {
+      "Rank": 3,
+      "Player": "rastaf",
+      "Points": 15,
+      "Wins": 6,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.58333,
+      "GWP": 0.66667,
+      "OGWP": 0.5621
+    },
+    {
+      "Rank": 4,
+      "Player": "_Falcon_",
+      "Points": 15,
+      "Wins": 5,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.58333,
+      "GWP": 0.625,
+      "OGWP": 0.55883
+    },
+    {
+      "Rank": 5,
+      "Player": "jtl005",
+      "Points": 15,
+      "Wins": 8,
+      "Losses": 1,
+      "Draws": 0,
+      "OMWP": 0.52778,
+      "GWP": 0.6875,
+      "OGWP": 0.50169
+    },
+    {
+      "Rank": 6,
+      "Player": "Sorathrix",
+      "Points": 15,
+      "Wins": 5,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5,
+      "GWP": 0.625,
+      "OGWP": 0.49534
+    },
+    {
+      "Rank": 7,
+      "Player": "yPrincipe",
+      "Points": 12,
+      "Wins": 6,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.61111,
+      "GWP": 0.64286,
+      "OGWP": 0.53867
+    },
+    {
+      "Rank": 8,
+      "Player": "novaschin22",
+      "Points": 12,
+      "Wins": 5,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.61111,
+      "GWP": 0.61538,
+      "OGWP": 0.57619
+    },
+    {
+      "Rank": 9,
+      "Player": "1OR513N86",
+      "Points": 12,
+      "Wins": 4,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.59444,
+      "GWP": 0.5625,
+      "OGWP": 0.55351
+    },
+    {
+      "Rank": 10,
+      "Player": "Nuserdog",
+      "Points": 12,
+      "Wins": 4,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.59444,
+      "GWP": 0.5625,
+      "OGWP": 0.53199
+    },
+    {
+      "Rank": 11,
+      "Player": "hugofreitas1",
+      "Points": 12,
+      "Wins": 4,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.58333,
+      "GWP": 0.625,
+      "OGWP": 0.55764
+    },
+    {
+      "Rank": 12,
+      "Player": "Mistakenn",
+      "Points": 12,
+      "Wins": 4,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.55556,
+      "GWP": 0.625,
+      "OGWP": 0.53996
+    },
+    {
+      "Rank": 13,
+      "Player": "Haaland",
+      "Points": 12,
+      "Wins": 4,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5,
+      "GWP": 0.6,
+      "OGWP": 0.48044
+    },
+    {
+      "Rank": 14,
+      "Player": "makaaaa",
+      "Points": 12,
+      "Wins": 4,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.44444,
+      "GWP": 0.52941,
+      "OGWP": 0.47712
+    },
+    {
+      "Rank": 15,
+      "Player": "JhonnySeJugar",
+      "Points": 12,
+      "Wins": 4,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.41667,
+      "GWP": 0.6,
+      "OGWP": 0.45218
+    },
+    {
+      "Rank": 16,
+      "Player": "MAFS",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.66667,
+      "GWP": 0.53333,
+      "OGWP": 0.57917
+    },
+    {
+      "Rank": 17,
+      "Player": "NickBolas90",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.63889,
+      "GWP": 0.6,
+      "OGWP": 0.54518
+    },
+    {
+      "Rank": 18,
+      "Player": "Capitano_CL",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.61111,
+      "GWP": 0.46667,
+      "OGWP": 0.57579
+    },
+    {
+      "Rank": 19,
+      "Player": "ttv_kingjulien",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.58334,
+      "GWP": 0.52941,
+      "OGWP": 0.53546
+    },
+    {
+      "Rank": 20,
+      "Player": "fazparte",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.55556,
+      "GWP": 0.5,
+      "OGWP": 0.48941
+    },
+    {
+      "Rank": 21,
+      "Player": "_EzMud1",
+      "Points": 9,
+      "Wins": 2,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.53333,
+      "GWP": 0.5,
+      "OGWP": 0.49064
+    },
+    {
+      "Rank": 22,
+      "Player": "Pleyboy",
+      "Points": 9,
+      "Wins": 2,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.53333,
+      "GWP": 0.46154,
+      "OGWP": 0.5025
+    },
+    {
+      "Rank": 23,
+      "Player": "cs2376jr",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.52778,
+      "GWP": 0.5,
+      "OGWP": 0.50695
+    },
+    {
+      "Rank": 24,
+      "Player": "DJK3V1N",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.5,
+      "GWP": 0.53333,
+      "OGWP": 0.47325
+    },
+    {
+      "Rank": 25,
+      "Player": "Danielpena397",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.5,
+      "GWP": 0.5,
+      "OGWP": 0.48748
+    },
+    {
+      "Rank": 26,
+      "Player": "marcofabrizi",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.48333,
+      "GWP": 0.57143,
+      "OGWP": 0.46528
+    },
+    {
+      "Rank": 27,
+      "Player": "Matts",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.47222,
+      "GWP": 0.53333,
+      "OGWP": 0.48427
+    },
+    {
+      "Rank": 28,
+      "Player": "photolytic",
+      "Points": 9,
+      "Wins": 3,
+      "Losses": 3,
+      "Draws": 0,
+      "OMWP": 0.47222,
+      "GWP": 0.5,
+      "OGWP": 0.47639
+    },
+    {
+      "Rank": 29,
+      "Player": "musasabi",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 4,
+      "Draws": 0,
+      "OMWP": 0.55556,
+      "GWP": 0.33333,
+      "OGWP": 0.53407
+    },
+    {
+      "Rank": 30,
+      "Player": "ChuChuMTFKR",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.54167,
+      "GWP": 0.5,
+      "OGWP": 0.50833
+    },
+    {
+      "Rank": 31,
+      "Player": "mami",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 4,
+      "Draws": 0,
+      "OMWP": 0.52778,
+      "GWP": 0.375,
+      "OGWP": 0.50794
+    },
+    {
+      "Rank": 32,
+      "Player": "yunyu1234",
+      "Points": 6,
+      "Wins": 2,
+      "Losses": 2,
+      "Draws": 0,
+      "OMWP": 0.5,
+      "GWP": 0.5,
+      "OGWP": 0.49938
+    }
+  ]
 }
